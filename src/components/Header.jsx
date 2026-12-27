@@ -2,8 +2,15 @@ import React, { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import config from '../config/conferenceConfig.json';
 
-export default function Header({ currentPath, onNavigate }) {
+export default function Header({ currentPath, onNavigate, siteSettings }) {
   const [menuOpen, setMenuOpen] = useState(false);
+
+  const visibleNav = config.navigation.filter((item) => {
+    if (item.requiresFlag === 'showRegistration') {
+      return Boolean(siteSettings?.registration_open);
+    }
+    return true;
+  });
 
   const handleLinkClick = (e, path) => {
     e.preventDefault();
@@ -26,7 +33,7 @@ export default function Header({ currentPath, onNavigate }) {
         </a>
 
         <nav className="site-nav" aria-label="Primary navigation">
-          {config.navigation.map((item) => {
+          {visibleNav.map((item) => {
             const isRegister = item.path === '/register';
             const isActive =
               item.path === '/'
@@ -67,7 +74,7 @@ export default function Header({ currentPath, onNavigate }) {
 
       <div className={`mobile-nav ${menuOpen ? 'mobile-nav--open' : ''}`}>
         <div className="container mobile-nav__list">
-          {config.navigation.map((item) => {
+          {visibleNav.map((item) => {
             const isActive =
               item.path === '/'
                 ? currentPath === '/'

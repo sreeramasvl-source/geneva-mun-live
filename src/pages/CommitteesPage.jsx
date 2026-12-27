@@ -2,11 +2,15 @@ import React from 'react';
 import { ArrowRight } from 'lucide-react';
 import config from '../config/conferenceConfig.json';
 
-export default function CommitteesPage({ onNavigate }) {
+export default function CommitteesPage({ onNavigate, siteSettings }) {
   const go = (e, path) => {
     e.preventDefault();
     onNavigate(path);
   };
+
+  const registrationOpen = Boolean(siteSettings?.registration_open);
+  const matrixPublic = Boolean(siteSettings?.matrix_public);
+  const googleFormUrl = (siteSettings?.google_form_url || '').trim();
 
   return (
     <div>
@@ -18,25 +22,37 @@ export default function CommitteesPage({ onNavigate }) {
           <h1 className="page-header__title">Committees</h1>
           <p className="page-header__subtitle">
             Four rooms, straightforward mandates, and explicit placeholders where room numbers and
-            chairs are still pending confirmation. Jump directly into the searchable Country Matrix
-            or Background Guide Hub for any committee below.
+            chairs are still pending confirmation. Jump directly into the{' '}
+            {matrixPublic ? 'Country Matrix or Background Guide Hub' : 'Background Guide Hub'} for
+            any committee below.
           </p>
           <div style={{ marginTop: '1.35rem', display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
             <a
-              href="/prep-hub?tab=matrix"
+              href={`/prep-hub?tab=${matrixPublic ? 'matrix' : 'guides'}`}
               className="btn btn--primary btn--sm"
-              onClick={(e) => go(e, '/prep-hub?tab=matrix')}
+              onClick={(e) => go(e, `/prep-hub?tab=${matrixPublic ? 'matrix' : 'guides'}`)}
             >
-              Open Matrix &amp; Guides
+              {matrixPublic ? 'Open Matrix & Guides' : 'Open Background Guides'}
               <ArrowRight size={14} />
             </a>
-            <a
-              href="/register"
-              className="btn btn--sm"
-              onClick={(e) => go(e, '/register')}
-            >
-              Go to Registration
-            </a>
+            {registrationOpen ? (
+              <a
+                href="/register"
+                className="btn btn--sm"
+                onClick={(e) => go(e, '/register')}
+              >
+                Go to Registration
+              </a>
+            ) : googleFormUrl ? (
+              <a
+                href={googleFormUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="btn btn--sm"
+              >
+                Delegate Google Form
+              </a>
+            ) : null}
           </div>
         </div>
       </section>
@@ -106,28 +122,42 @@ export default function CommitteesPage({ onNavigate }) {
                       gap: '0.75rem'
                     }}
                   >
-                    <a
-                      href={`/prep-hub?tab=matrix&committee=${c.id}`}
-                      className="btn btn--sm btn--primary"
-                      onClick={(e) => go(e, `/prep-hub?tab=matrix&committee=${c.id}`)}
-                    >
-                      View {c.shortName} Matrix
-                    </a>
+                    {matrixPublic && (
+                      <a
+                        href={`/prep-hub?tab=matrix&committee=${c.id}`}
+                        className="btn btn--sm btn--primary"
+                        onClick={(e) => go(e, `/prep-hub?tab=matrix&committee=${c.id}`)}
+                      >
+                        View {c.shortName} Matrix
+                      </a>
+                    )}
                     <a
                       href={`/prep-hub?tab=guides&committee=${c.id}`}
-                      className="btn btn--sm"
+                      className={`btn btn--sm ${matrixPublic ? '' : 'btn--primary'}`}
                       onClick={(e) => go(e, `/prep-hub?tab=guides&committee=${c.id}`)}
                     >
                       {c.shortName} Guide
                     </a>
-                    <a
-                      href={`/register?committee=${c.id}`}
-                      className="text-link"
-                      style={{ alignSelf: 'center', marginLeft: '0.25rem' }}
-                      onClick={(e) => go(e, `/register?committee=${c.id}`)}
-                    >
-                      Apply for {c.shortName}
-                    </a>
+                    {registrationOpen ? (
+                      <a
+                        href={`/register?committee=${c.id}`}
+                        className="text-link"
+                        style={{ alignSelf: 'center', marginLeft: '0.25rem' }}
+                        onClick={(e) => go(e, `/register?committee=${c.id}`)}
+                      >
+                        Apply for {c.shortName}
+                      </a>
+                    ) : googleFormUrl ? (
+                      <a
+                        href={googleFormUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="text-link"
+                        style={{ alignSelf: 'center', marginLeft: '0.25rem' }}
+                      >
+                        Apply via Form
+                      </a>
+                    ) : null}
                   </div>
                 </div>
 

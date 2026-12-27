@@ -4,11 +4,16 @@ import config from '../config/conferenceConfig.json';
 import PowersMap from '../components/PowersMap';
 import PortraitStrip from '../components/PortraitStrip';
 
-export default function HomePage({ onNavigate }) {
+export default function HomePage({ onNavigate, siteSettings }) {
   const go = (e, path) => {
     e.preventDefault();
     onNavigate(path);
   };
+
+  const registrationOpen = Boolean(siteSettings?.registration_open);
+  const matrixPublic = Boolean(siteSettings?.matrix_public);
+  const googleFormUrl = (siteSettings?.google_form_url || '').trim();
+  const statusLabel = registrationOpen ? 'Registration Open' : config.site.registrationStatus;
 
   return (
     <div>
@@ -18,7 +23,7 @@ export default function HomePage({ onNavigate }) {
           <div className="hero__masthead">
             <span>{config.site.edition}</span>
             <span>{config.site.city} &middot; Dates: {config.site.dates}</span>
-            <span>{config.site.registrationStatus}</span>
+            <span>{statusLabel}</span>
           </div>
 
           <div className="hero__grid">
@@ -30,30 +35,55 @@ export default function HomePage({ onNavigate }) {
               <p className="hero__intro">{config.site.heroIntro}</p>
 
               <div className="hero__actions">
+                {registrationOpen ? (
+                  <a
+                    href="/register"
+                    id="hero-register-btn"
+                    className="btn btn--primary"
+                    onClick={(e) => go(e, '/register')}
+                  >
+                    Register
+                    <ArrowRight size={15} />
+                  </a>
+                ) : googleFormUrl ? (
+                  <a
+                    href={googleFormUrl}
+                    id="hero-google-form-btn"
+                    className="btn btn--primary"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Delegate Form
+                    <ArrowRight size={15} />
+                  </a>
+                ) : (
+                  <a
+                    href="/committees"
+                    id="hero-committees-primary-btn"
+                    className="btn btn--primary"
+                    onClick={(e) => go(e, '/committees')}
+                  >
+                    Explore Committees
+                    <ArrowRight size={15} />
+                  </a>
+                )}
+                {(registrationOpen || googleFormUrl) && (
+                  <a
+                    href="/committees"
+                    id="hero-committees-btn"
+                    className="btn"
+                    onClick={(e) => go(e, '/committees')}
+                  >
+                    Committees
+                  </a>
+                )}
                 <a
-                  href="/register"
-                  id="hero-register-btn"
-                  className="btn btn--primary"
-                  onClick={(e) => go(e, '/register')}
-                >
-                  Register
-                  <ArrowRight size={15} />
-                </a>
-                <a
-                  href="/committees"
-                  id="hero-committees-btn"
-                  className="btn"
-                  onClick={(e) => go(e, '/committees')}
-                >
-                  Committees
-                </a>
-                <a
-                  href="/prep-hub"
+                  href={`/prep-hub?tab=${matrixPublic ? 'matrix' : 'guides'}`}
                   id="hero-prephub-link"
                   className="text-link"
-                  onClick={(e) => go(e, '/prep-hub')}
+                  onClick={(e) => go(e, `/prep-hub?tab=${matrixPublic ? 'matrix' : 'guides'}`)}
                 >
-                  Matrix &amp; Guides
+                  {matrixPublic ? 'Matrix & Guides' : 'Background Guides'}
                   <ArrowRight size={13} />
                 </a>
               </div>
@@ -217,25 +247,49 @@ export default function HomePage({ onNavigate }) {
           <div className="closing-callout">
             <p className="closing-callout__script">Your placard is waiting.</p>
             <p className="closing-callout__copy">
-              Browse open seats in the country matrix, read the committee briefings, or register a
-              preference directly with the Secretariat.
+              {registrationOpen
+                ? 'Browse open seats in the country matrix, read the committee briefings, or register a preference directly with the Secretariat.'
+                : 'Read the committee briefings, explore the conference dossiers, and reach out to the Secretariat with any questions.'}
             </p>
             <div className="closing-callout__actions">
+              {registrationOpen ? (
+                <a
+                  href="/register"
+                  id="closing-register-btn"
+                  className="btn btn--primary"
+                  onClick={(e) => go(e, '/register')}
+                >
+                  Register as a Delegate
+                  <ArrowRight size={15} />
+                </a>
+              ) : googleFormUrl ? (
+                <a
+                  href={googleFormUrl}
+                  id="closing-google-form-btn"
+                  className="btn btn--primary"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Open Delegate Form
+                  <ArrowRight size={15} />
+                </a>
+              ) : (
+                <a
+                  href="/committees"
+                  id="closing-committees-btn"
+                  className="btn btn--primary"
+                  onClick={(e) => go(e, '/committees')}
+                >
+                  View Committees
+                  <ArrowRight size={15} />
+                </a>
+              )}
               <a
-                href="/register"
-                id="closing-register-btn"
-                className="btn btn--primary"
-                onClick={(e) => go(e, '/register')}
-              >
-                Register as a Delegate
-                <ArrowRight size={15} />
-              </a>
-              <a
-                href="/prep-hub?tab=matrix"
+                href={`/prep-hub?tab=${matrixPublic ? 'matrix' : 'guides'}`}
                 className="btn btn--light"
-                onClick={(e) => go(e, '/prep-hub?tab=matrix')}
+                onClick={(e) => go(e, `/prep-hub?tab=${matrixPublic ? 'matrix' : 'guides'}`)}
               >
-                View Country Matrix
+                {matrixPublic ? 'View Country Matrix' : 'Read Background Guides'}
               </a>
             </div>
           </div>

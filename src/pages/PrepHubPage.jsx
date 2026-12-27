@@ -12,12 +12,14 @@ function normalizeCommittee(val) {
   return VALID_COMMITTEES.includes(upper) ? upper : 'All';
 }
 
-export default function PrepHubPage({ queryParams, onReplaceQuery, onNavigate }) {
-  const initialTab = queryParams.get('tab') === 'guides' ? 'guides' : 'matrix';
+export default function PrepHubPage({ queryParams, onReplaceQuery, onNavigate, siteSettings }) {
+  const matrixPublic = Boolean(siteSettings?.matrix_public);
+  const paramTab = queryParams.get('tab');
+  const resolvedDefaultTab = paramTab === 'guides' ? 'guides' : paramTab === 'matrix' ? 'matrix' : matrixPublic ? 'matrix' : 'guides';
   const initialCommittee = normalizeCommittee(queryParams.get('committee'));
   const initialSearch = queryParams.get('search') || '';
 
-  const [tab, setTab] = useState(initialTab);
+  const [tab, setTab] = useState(resolvedDefaultTab);
   const [committee, setCommittee] = useState(initialCommittee);
   const [search, setSearch] = useState(initialSearch);
   const [availability, setAvailability] = useState('All');
@@ -28,10 +30,11 @@ export default function PrepHubPage({ queryParams, onReplaceQuery, onNavigate })
 
   // Sync state when URL query params change via navigation links
   useEffect(() => {
-    setTab(queryParams.get('tab') === 'guides' ? 'guides' : 'matrix');
+    const nextParamTab = queryParams.get('tab');
+    setTab(nextParamTab === 'guides' ? 'guides' : nextParamTab === 'matrix' ? 'matrix' : matrixPublic ? 'matrix' : 'guides');
     setCommittee(normalizeCommittee(queryParams.get('committee')));
     setSearch(queryParams.get('search') || '');
-  }, [queryParams.toString()]);
+  }, [queryParams.toString(), matrixPublic]);
 
   const pushParams = (nextTab, nextCommittee, nextSearch) => {
     const params = new URLSearchParams();
@@ -86,9 +89,9 @@ export default function PrepHubPage({ queryParams, onReplaceQuery, onNavigate })
           </span>
           <h1 className="page-header__title">Matrix &amp; Guides</h1>
           <p className="page-header__subtitle">
-            Search open country assignments across all four committees or preview structured
-            background guide briefings before submitting your registration preferences. Filters stay
-            synced across both views and in the URL.
+            {matrixPublic
+              ? 'Search available country seats across all four committees or preview structured background guide briefings. Filters stay synced across both views and in the URL.'
+              : 'Preview structured background guide briefings for all four committees. The Country Matrix is currently private to the Secretariat.'}
           </p>
 
           <div className="hub-tabs" role="tablist" aria-label="Prep Hub sections">
@@ -100,7 +103,7 @@ export default function PrepHubPage({ queryParams, onReplaceQuery, onNavigate })
               className={`hub-tab ${tab === 'matrix' ? 'hub-tab--active' : ''}`}
               onClick={() => handleTabChange('matrix')}
             >
-              Country Matrix
+              Country Matrix{!matrixPublic ? ' (Private)' : ''}
             </button>
             <button
               type="button"
@@ -130,6 +133,9 @@ export default function PrepHubPage({ queryParams, onReplaceQuery, onNavigate })
               onTierChange={setTier}
               onResetFilters={handleResetFilters}
               onRequestPortfolio={setSelectedPortfolio}
+              siteSettings={siteSettings}
+              onNavigate={onNavigate}
+              onSwitchToGuides={() => handleTabChange('guides')}
             />
           ) : (
             <BackgroundGuides
@@ -149,6 +155,7 @@ export default function PrepHubPage({ queryParams, onReplaceQuery, onNavigate })
         entry={selectedPortfolio}
         onClose={() => setSelectedPortfolio(null)}
         onProceedToRegister={handleProceedToRegister}
+        siteSettings={siteSettings}
       />
     </div>
   );
