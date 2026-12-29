@@ -1,0 +1,3669 @@
+[
+  {
+    "id": "disec-cd",
+    "country": "Democratic Republic of the Congo",
+    "isoCode": "CD",
+    "committee": "DISEC",
+    "topicGroup": "Active Armed Conflict & Militia Crisis",
+    "region": "Central Africa",
+    "bloc": "African Group",
+    "tier": "Regional",
+    "reason": "Intense eastern conflict, dozens of armed militias, and illicit arms flows drive one of the world's worst security crises.",
+    "rationale": "Intense eastern conflict, dozens of armed militias, and illicit arms flows drive one of the world's worst security crises.",
+    "topics": [
+      "armed conflict",
+      "militias",
+      "peacekeeping",
+      "illicit arms",
+      "drc"
+    ]
+  },
+  {
+    "id": "disec-sd",
+    "country": "Sudan",
+    "isoCode": "SD",
+    "committee": "DISEC",
+    "topicGroup": "Active Civil War & Weapons Proliferation",
+    "region": "Northeast Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Devastating nationwide civil war, massive displacement, and unchecked arms transfers mark one of the world's worst crises.",
+    "rationale": "Devastating nationwide civil war, massive displacement, and unchecked arms transfers mark one of the world's worst crises.",
+    "topics": [
+      "civil war",
+      "arms transfers",
+      "embargo",
+      "displacement",
+      "africa"
+    ]
+  },
+  {
+    "id": "disec-il",
+    "country": "Israel",
+    "isoCode": "IL",
+    "committee": "DISEC",
+    "topicGroup": "Active Regional Conflict & Military AI",
+    "region": "Middle East",
+    "bloc": "WEOG",
+    "tier": "Regional",
+    "reason": "Multi-front armed conflict, high defense burdens, and scrutiny over AI-assisted targeting dominate its primary deficit.",
+    "rationale": "Multi-front armed conflict, high defense burdens, and scrutiny over AI-assisted targeting dominate its primary deficit.",
+    "topics": [
+      "active conflict",
+      "defense burden",
+      "ai targeting",
+      "ihl",
+      "autonomous weapons"
+    ]
+  },
+  {
+    "id": "disec-am",
+    "country": "Armenia",
+    "isoCode": "AM",
+    "committee": "DISEC",
+    "topicGroup": "Active Security Stakes & Deterrence Deficit",
+    "region": "South Caucasus",
+    "bloc": "Eastern European Group",
+    "tier": "Emerging",
+    "reason": "Acute regional security asymmetries and drone-warfare vulnerabilities drive urgent conventional defense deficits.",
+    "rationale": "Acute regional security asymmetries and drone-warfare vulnerabilities drive urgent conventional defense deficits.",
+    "topics": [
+      "drones",
+      "regional security",
+      "caucasus",
+      "deterrence",
+      "border security"
+    ]
+  },
+  {
+    "id": "disec-ht",
+    "country": "Haiti",
+    "isoCode": "HT",
+    "committee": "DISEC",
+    "topicGroup": "Acute Armed-Gang & Security Vacuum",
+    "region": "Caribbean",
+    "bloc": "GRULAC",
+    "tier": "Emerging",
+    "reason": "Near-total collapse of state security control, illicit firearms inflows, and gang violence define its gravest crisis.",
+    "rationale": "Near-total collapse of state security control, illicit firearms inflows, and gang violence define its gravest crisis.",
+    "topics": [
+      "security vacuum",
+      "armed gangs",
+      "arms trafficking",
+      "stabilization",
+      "caribbean"
+    ]
+  },
+  {
+    "id": "disec-kr",
+    "country": "Republic of Korea",
+    "isoCode": "KR",
+    "committee": "DISEC",
+    "topicGroup": "Acute Peninsula Security & Chip Controls",
+    "region": "East Asia",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Major Power",
+    "reason": "Persistent peninsula military threats, heavy defense outlays, and dual-use chip export stakes define its main deficit.",
+    "rationale": "Persistent peninsula military threats, heavy defense outlays, and dual-use chip export stakes define its main deficit.",
+    "topics": [
+      "peninsula security",
+      "semiconductors",
+      "export controls",
+      "reaim",
+      "deterrence"
+    ]
+  },
+  {
+    "id": "disec-dk",
+    "country": "Denmark",
+    "isoCode": "DK",
+    "committee": "DISEC",
+    "topicGroup": "Arctic Security & Defense Spending Gap",
+    "region": "Northern Europe",
+    "bloc": "Nordic / NATO",
+    "tier": "Regional",
+    "reason": "Expanded Arctic/Baltic defense commitments expose historical underinvestment in military readiness and air defense.",
+    "rationale": "Expanded Arctic/Baltic defense commitments expose historical underinvestment in military readiness and air defense.",
+    "topics": [
+      "arctic security",
+      "baltic defense",
+      "nato",
+      "defense spending",
+      "readiness"
+    ]
+  },
+  {
+    "id": "disec-no",
+    "country": "Norway",
+    "isoCode": "NO",
+    "committee": "DISEC",
+    "topicGroup": "Arctic Surveillance & Deterrence Needs",
+    "region": "Northern Europe",
+    "bloc": "Nordic / WEOG",
+    "tier": "Regional",
+    "reason": "Vast Arctic frontier and critical European subsea energy pipelines expose acute strategic security vulnerabilities.",
+    "rationale": "Vast Arctic frontier and critical European subsea energy pipelines expose acute strategic security vulnerabilities.",
+    "topics": [
+      "arctic frontier",
+      "energy pipelines",
+      "nato",
+      "deterrence",
+      "nordic"
+    ]
+  },
+  {
+    "id": "disec-iq",
+    "country": "Iraq",
+    "isoCode": "IQ",
+    "committee": "DISEC",
+    "topicGroup": "Armed Factions & Post-War Security Gaps",
+    "region": "Middle East",
+    "bloc": "Arab Group",
+    "tier": "Regional",
+    "reason": "Proliferation of non-state militias, unexploded ordnance, and regional spillover strikes strain sovereign security.",
+    "rationale": "Proliferation of non-state militias, unexploded ordnance, and regional spillover strikes strain sovereign security.",
+    "topics": [
+      "non-state militias",
+      "ordnance",
+      "regional spillover",
+      "arab group",
+      "security"
+    ]
+  },
+  {
+    "id": "disec-ec",
+    "country": "Ecuador",
+    "isoCode": "EC",
+    "committee": "DISEC",
+    "topicGroup": "Armed-Gang Crisis & Internal Security",
+    "region": "South America",
+    "bloc": "GRULAC",
+    "tier": "Emerging",
+    "reason": "Escalating armed-gang violence, prison crises, and illicit weapon imports triggered acute internal security emergencies.",
+    "rationale": "Escalating armed-gang violence, prison crises, and illicit weapon imports triggered acute internal security emergencies.",
+    "topics": [
+      "armed gangs",
+      "weapon smuggling",
+      "internal security",
+      "grulac",
+      "arms control"
+    ]
+  },
+  {
+    "id": "disec-br",
+    "country": "Brazil",
+    "isoCode": "BR",
+    "committee": "DISEC",
+    "topicGroup": "Arms Trafficking & Urban Security Deficit",
+    "region": "South America",
+    "bloc": "GRULAC",
+    "tier": "Major Power",
+    "reason": "High firearms-violence levels and porous border smuggling routes highlight acute domestic and regional arms-control needs.",
+    "rationale": "High firearms-violence levels and porous border smuggling routes highlight acute domestic and regional arms-control needs.",
+    "topics": [
+      "arms trafficking",
+      "small arms",
+      "urban security",
+      "borders",
+      "grulac"
+    ]
+  },
+  {
+    "id": "disec-ro",
+    "country": "Romania",
+    "isoCode": "RO",
+    "committee": "DISEC",
+    "topicGroup": "Black Sea Security & Defense Modernization",
+    "region": "Eastern Europe",
+    "bloc": "European Union / NATO",
+    "tier": "Regional",
+    "reason": "Direct Black Sea conflict spillovers, drone incursions, and legacy equipment force accelerated defense investment.",
+    "rationale": "Direct Black Sea conflict spillovers, drone incursions, and legacy equipment force accelerated defense investment.",
+    "topics": [
+      "black sea",
+      "drone incursions",
+      "defense modernization",
+      "nato",
+      "security"
+    ]
+  },
+  {
+    "id": "disec-pk",
+    "country": "Pakistan",
+    "isoCode": "PK",
+    "committee": "DISEC",
+    "topicGroup": "Border Security & High Defense Burden",
+    "region": "South Asia",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Regional",
+    "reason": "Active border insurgencies, strategic nuclear deterrence, and heavy defense spending relative to revenue strain security.",
+    "rationale": "Active border insurgencies, strategic nuclear deterrence, and heavy defense spending relative to revenue strain security.",
+    "topics": [
+      "border insurgency",
+      "nuclear deterrence",
+      "defense burden",
+      "south asia",
+      "arms"
+    ]
+  },
+  {
+    "id": "disec-fi",
+    "country": "Finland",
+    "isoCode": "FI",
+    "committee": "DISEC",
+    "topicGroup": "Border Security & Rapid Defense Posture",
+    "region": "Northern Europe",
+    "bloc": "Nordic / NATO",
+    "tier": "Regional",
+    "reason": "Extended strategic border pressures require sustained territorial-defense funding and allied ammunition supply security.",
+    "rationale": "Extended strategic border pressures require sustained territorial-defense funding and allied ammunition supply security.",
+    "topics": [
+      "territorial defense",
+      "nato",
+      "border security",
+      "defense budget",
+      "nordic"
+    ]
+  },
+  {
+    "id": "disec-bz",
+    "country": "Belize",
+    "isoCode": "BZ",
+    "committee": "DISEC",
+    "topicGroup": "Border Security & Small-Arms Proliferation",
+    "region": "Central America",
+    "bloc": "GRULAC",
+    "tier": "Observer",
+    "reason": "Limited border-policing capacity and regional firearms trafficking create heightened internal security vulnerability.",
+    "rationale": "Limited border-policing capacity and regional firearms trafficking create heightened internal security vulnerability.",
+    "topics": [
+      "small arms",
+      "border security",
+      "trafficking",
+      "central america",
+      "security"
+    ]
+  },
+  {
+    "id": "disec-gy",
+    "country": "Guyana",
+    "isoCode": "GY",
+    "committee": "DISEC",
+    "topicGroup": "Border Tension & Defense Capacity Gap",
+    "region": "South America",
+    "bloc": "GRULAC",
+    "tier": "Observer",
+    "reason": "Active territorial border pressures outpace small conventional defense and maritime-surveillance capabilities.",
+    "rationale": "Active territorial border pressures outpace small conventional defense and maritime-surveillance capabilities.",
+    "topics": [
+      "border tension",
+      "maritime surveillance",
+      "defense capacity",
+      "grulac",
+      "security"
+    ]
+  },
+  {
+    "id": "disec-so",
+    "country": "Somalia",
+    "isoCode": "SO",
+    "committee": "DISEC",
+    "topicGroup": "Chronic Insurgency & Fragile Security",
+    "region": "East Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Persistent militant insurgency, weak federal forces, and arms-embargo leakage define an extreme security crisis.",
+    "rationale": "Persistent militant insurgency, weak federal forces, and arms-embargo leakage define an extreme security crisis.",
+    "topics": [
+      "insurgency",
+      "arms embargo",
+      "fragile state",
+      "peacekeeping",
+      "east africa"
+    ]
+  },
+  {
+    "id": "disec-fr",
+    "country": "France",
+    "isoCode": "FR",
+    "committee": "DISEC",
+    "topicGroup": "Defense Exports & Dual-Use Governance",
+    "region": "Western Europe",
+    "bloc": "European Union / P5",
+    "tier": "Major Power",
+    "reason": "Major arms-export footprint creates high-stakes obligations on end-use monitoring and autonomous-weapons governance.",
+    "rationale": "Major arms-export footprint creates high-stakes obligations on end-use monitoring and autonomous-weapons governance.",
+    "topics": [
+      "arms exports",
+      "end-use monitoring",
+      "autonomous weapons",
+      "wassenaar",
+      "p5"
+    ]
+  },
+  {
+    "id": "disec-gb",
+    "country": "United Kingdom",
+    "isoCode": "GB",
+    "committee": "DISEC",
+    "topicGroup": "Defense Readiness & Export Controls",
+    "region": "Northern Europe",
+    "bloc": "WEOG / P5",
+    "tier": "Major Power",
+    "reason": "Stretched naval/ammunition stockpiles and high-stakes dual-use arms export obligations drive key security deficits.",
+    "rationale": "Stretched naval/ammunition stockpiles and high-stakes dual-use arms export obligations drive key security deficits.",
+    "topics": [
+      "defense stockpiles",
+      "export controls",
+      "autonomous weapons",
+      "nato",
+      "p5"
+    ]
+  },
+  {
+    "id": "disec-de",
+    "country": "Germany",
+    "isoCode": "DE",
+    "committee": "DISEC",
+    "topicGroup": "Defense Readiness & Export-Control Reform",
+    "region": "Western Europe",
+    "bloc": "European Union / NATO",
+    "tier": "Major Power",
+    "reason": "Decades of defense underinvestment and dual-use chip export compliance dominate Germany's current security deficit.",
+    "rationale": "Decades of defense underinvestment and dual-use chip export compliance dominate Germany's current security deficit.",
+    "topics": [
+      "defense readiness",
+      "export controls",
+      "dual-use tech",
+      "nato",
+      "procurement"
+    ]
+  },
+  {
+    "id": "disec-cy",
+    "country": "Cyprus",
+    "isoCode": "CY",
+    "committee": "DISEC",
+    "topicGroup": "Divided-Island Security & Arms Buildup",
+    "region": "Eastern Mediterranean",
+    "bloc": "European Union / Asia-Pacific",
+    "tier": "Observer",
+    "reason": "Protracted territorial division, militarized buffer zones, and maritime flashpoints define its primary security deficit.",
+    "rationale": "Protracted territorial division, militarized buffer zones, and maritime flashpoints define its primary security deficit.",
+    "topics": [
+      "buffer zone",
+      "maritime flashpoint",
+      "peacekeeping",
+      "mediterranean",
+      "security"
+    ]
+  },
+  {
+    "id": "disec-be",
+    "country": "Belgium",
+    "isoCode": "BE",
+    "committee": "DISEC",
+    "topicGroup": "Dual-Use Controls & Defense Readiness Gap",
+    "region": "Western Europe",
+    "bloc": "European Union / NATO",
+    "tier": "Regional",
+    "reason": "Historically low defense-spending share and busy port hubs create readiness and dual-use export-control vulnerabilities.",
+    "rationale": "Historically low defense-spending share and busy port hubs create readiness and dual-use export-control vulnerabilities.",
+    "topics": [
+      "defense spending",
+      "export controls",
+      "dual-use",
+      "nato",
+      "port security"
+    ]
+  },
+  {
+    "id": "disec-jm",
+    "country": "Jamaica",
+    "isoCode": "JM",
+    "committee": "DISEC",
+    "topicGroup": "Firearms Violence & Arms Smuggling",
+    "region": "Caribbean",
+    "bloc": "GRULAC",
+    "tier": "Observer",
+    "reason": "High rates of illegal firearms violence and maritime smuggling routes drive critical small-arms control deficits.",
+    "rationale": "High rates of illegal firearms violence and maritime smuggling routes drive critical small-arms control deficits.",
+    "topics": [
+      "illegal firearms",
+      "arms smuggling",
+      "caribbean",
+      "customs",
+      "security"
+    ]
+  },
+  {
+    "id": "disec-cf",
+    "country": "Central African Republic",
+    "isoCode": "CF",
+    "committee": "DISEC",
+    "topicGroup": "Fragile State & Armed-Group Control",
+    "region": "Central Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Persistent armed-group presence, weak state forces, and UN arms-embargo challenges define severe security deficits.",
+    "rationale": "Persistent armed-group presence, weak state forces, and UN arms-embargo challenges define severe security deficits.",
+    "topics": [
+      "arms embargo",
+      "armed groups",
+      "peacekeeping",
+      "fragile state",
+      "stabilization"
+    ]
+  },
+  {
+    "id": "disec-lv",
+    "country": "Latvia",
+    "isoCode": "LV",
+    "committee": "DISEC",
+    "topicGroup": "Frontline Border & Defense Spending",
+    "region": "Northern Europe",
+    "bloc": "European Union / NATO",
+    "tier": "Regional",
+    "reason": "Exposed eastern NATO border drives steep defense-budget increases, air-defense buildup, and dual-use trade enforcement.",
+    "rationale": "Exposed eastern NATO border drives steep defense-budget increases, air-defense buildup, and dual-use trade enforcement.",
+    "topics": [
+      "border defense",
+      "defense spending",
+      "nato",
+      "dual-use",
+      "baltic"
+    ]
+  },
+  {
+    "id": "disec-ee",
+    "country": "Estonia",
+    "isoCode": "EE",
+    "committee": "DISEC",
+    "topicGroup": "Frontline Deterrence & Cyber Defense",
+    "region": "Northern Europe",
+    "bloc": "European Union / NATO",
+    "tier": "Regional",
+    "reason": "Acute frontline border and cyber threats compel rapid defense spending and resilient dual-use technology controls.",
+    "rationale": "Acute frontline border and cyber threats compel rapid defense spending and resilient dual-use technology controls.",
+    "topics": [
+      "border deterrence",
+      "cyber defense",
+      "defense spending",
+      "nato",
+      "baltic"
+    ]
+  },
+  {
+    "id": "disec-ua",
+    "country": "Ukraine",
+    "isoCode": "UA",
+    "committee": "DISEC",
+    "topicGroup": "Full-Scale War & Autonomous Warfare",
+    "region": "Eastern Europe",
+    "bloc": "Eastern European Group",
+    "tier": "Regional",
+    "reason": "Active full-scale invasion defines the world's largest conventional, drone, and dual-use microelectronics security crisis.",
+    "rationale": "Active full-scale invasion defines the world's largest conventional, drone, and dual-use microelectronics security crisis.",
+    "topics": [
+      "active war",
+      "autonomous drones",
+      "defense spending",
+      "dual-use",
+      "ihl"
+    ]
+  },
+  {
+    "id": "disec-se",
+    "country": "Sweden",
+    "isoCode": "SE",
+    "committee": "DISEC",
+    "topicGroup": "Gang Firearms & NATO Deterrence Surge",
+    "region": "Northern Europe",
+    "bloc": "Nordic / NATO",
+    "tier": "Regional",
+    "reason": "Unprecedented smuggled-gun gang violence alongside new Baltic/Arctic NATO duties drive sharp security urgency.",
+    "rationale": "Unprecedented smuggled-gun gang violence alongside new Baltic/Arctic NATO duties drive sharp security urgency.",
+    "topics": [
+      "gun smuggling",
+      "nato accession",
+      "baltic defense",
+      "defense budget",
+      "nordic"
+    ]
+  },
+  {
+    "id": "disec-us",
+    "country": "United States",
+    "isoCode": "US",
+    "committee": "DISEC",
+    "topicGroup": "Global Arms Exports & Autonomous Tech",
+    "region": "North America",
+    "bloc": "WEOG / P5",
+    "tier": "Major Power",
+    "reason": "World's highest defense spending, vast arms exports, and leadership in military AI create defining global security stakes.",
+    "rationale": "World's highest defense spending, vast arms exports, and leadership in military AI create defining global security stakes.",
+    "topics": [
+      "arms exports",
+      "defense budget",
+      "military ai",
+      "semiconductors",
+      "p5"
+    ]
+  },
+  {
+    "id": "disec-pl",
+    "country": "Poland",
+    "isoCode": "PL",
+    "committee": "DISEC",
+    "topicGroup": "Highest-Tier NATO Defense Spending Need",
+    "region": "Central Europe",
+    "bloc": "European Union / NATO",
+    "tier": "Regional",
+    "reason": "Frontline Eastern Flank exposure compels massive defense-spending surges and rapid air/missile-defense modernization.",
+    "rationale": "Frontline Eastern Flank exposure compels massive defense-spending surges and rapid air/missile-defense modernization.",
+    "topics": [
+      "defense spending",
+      "eastern flank",
+      "missile defense",
+      "nato",
+      "deterrence"
+    ]
+  },
+  {
+    "id": "disec-md",
+    "country": "Republic of Moldova",
+    "isoCode": "MD",
+    "committee": "DISEC",
+    "topicGroup": "Hybrid Security & Territorial Vulnerability",
+    "region": "Eastern Europe",
+    "bloc": "Eastern European Group",
+    "tier": "Emerging",
+    "reason": "Unresolved breakaway-region troops, energy coercion, and minimal air defense expose severe security vulnerability.",
+    "rationale": "Unresolved breakaway-region troops, energy coercion, and minimal air defense expose severe security vulnerability.",
+    "topics": [
+      "territorial security",
+      "hybrid threats",
+      "air defense",
+      "eastern europe",
+      "neutrality"
+    ]
+  },
+  {
+    "id": "disec-tt",
+    "country": "Trinidad and Tobago",
+    "isoCode": "TT",
+    "committee": "DISEC",
+    "topicGroup": "Illegal Firearms & High Gun Violence",
+    "region": "Caribbean",
+    "bloc": "GRULAC",
+    "tier": "Observer",
+    "reason": "Surging homicides tied to imported illegal firearms and maritime smuggling represent its sharpest security crisis.",
+    "rationale": "Surging homicides tied to imported illegal firearms and maritime smuggling represent its sharpest security crisis.",
+    "topics": [
+      "illegal firearms",
+      "homicide rate",
+      "maritime smuggling",
+      "caribbean",
+      "security"
+    ]
+  },
+  {
+    "id": "disec-za",
+    "country": "South Africa",
+    "isoCode": "ZA",
+    "committee": "DISEC",
+    "topicGroup": "Illicit Arms & Domestic Security Crisis",
+    "region": "Southern Africa",
+    "bloc": "African Group",
+    "tier": "Regional",
+    "reason": "Severe violent crime fueled by stolen/illicit firearms and defense-capacity decline drive acute security deficits.",
+    "rationale": "Severe violent crime fueled by stolen/illicit firearms and defense-capacity decline drive acute security deficits.",
+    "topics": [
+      "illicit firearms",
+      "violent crime",
+      "defense decline",
+      "africa",
+      "arms control"
+    ]
+  },
+  {
+    "id": "disec-lc",
+    "country": "Saint Lucia",
+    "isoCode": "LC",
+    "committee": "DISEC",
+    "topicGroup": "Illicit Arms Inflows & Policing Strain",
+    "region": "Caribbean",
+    "bloc": "GRULAC",
+    "tier": "Observer",
+    "reason": "Rising gun-related violence linked to regional trafficking routes outpaces small-island security-enforcement capacity.",
+    "rationale": "Rising gun-related violence linked to regional trafficking routes outpaces small-island security-enforcement capacity.",
+    "topics": [
+      "gun violence",
+      "arms trafficking",
+      "policing strain",
+      "caribbean",
+      "security"
+    ]
+  },
+  {
+    "id": "disec-et",
+    "country": "Ethiopia",
+    "isoCode": "ET",
+    "committee": "DISEC",
+    "topicGroup": "Internal Conflict & Regional Fragility",
+    "region": "East Africa",
+    "bloc": "African Group",
+    "tier": "Regional",
+    "reason": "Post-war recovery, active regional insurgencies, and strained border tensions keep security needs paramount.",
+    "rationale": "Post-war recovery, active regional insurgencies, and strained border tensions keep security needs paramount.",
+    "topics": [
+      "internal conflict",
+      "insurgency",
+      "border tensions",
+      "small arms",
+      "east africa"
+    ]
+  },
+  {
+    "id": "disec-lu",
+    "country": "Luxembourg",
+    "isoCode": "LU",
+    "committee": "DISEC",
+    "topicGroup": "Low Defense-Ratio & Dual-Use Oversight",
+    "region": "Western Europe",
+    "bloc": "European Union / NATO",
+    "tier": "Regional",
+    "reason": "One of NATO's lowest defense-to-GDP ratios alongside major financial/tech hubs demanding strict dual-use compliance.",
+    "rationale": "One of NATO's lowest defense-to-GDP ratios alongside major financial/tech hubs demanding strict dual-use compliance.",
+    "topics": [
+      "defense ratio",
+      "dual-use compliance",
+      "nato",
+      "eu",
+      "oversight"
+    ]
+  },
+  {
+    "id": "disec-ie",
+    "country": "Ireland",
+    "isoCode": "IE",
+    "committee": "DISEC",
+    "topicGroup": "Maritime & Air-Defense Capability Gap",
+    "region": "Western Europe",
+    "bloc": "European Union / Neutral",
+    "tier": "Regional",
+    "reason": "Low defense outlays and limited radar/naval capacity expose vital Atlantic subsea infrastructure to modern threats.",
+    "rationale": "Low defense outlays and limited radar/naval capacity expose vital Atlantic subsea infrastructure to modern threats.",
+    "topics": [
+      "subsea cables",
+      "air defense",
+      "low defense spend",
+      "neutrality",
+      "eu"
+    ]
+  },
+  {
+    "id": "disec-nz",
+    "country": "New Zealand",
+    "isoCode": "NZ",
+    "committee": "DISEC",
+    "topicGroup": "Maritime Patrol & Defense Capability Gap",
+    "region": "Oceania",
+    "bloc": "WEOG",
+    "tier": "Regional",
+    "reason": "Vast South Pacific maritime zone outstrips aging naval, air-lift, and coastal-surveillance security capacity.",
+    "rationale": "Vast South Pacific maritime zone outstrips aging naval, air-lift, and coastal-surveillance security capacity.",
+    "topics": [
+      "maritime patrol",
+      "pacific security",
+      "defense capability",
+      "weog",
+      "surveillance"
+    ]
+  },
+  {
+    "id": "disec-sc",
+    "country": "Seychelles",
+    "isoCode": "SC",
+    "committee": "DISEC",
+    "topicGroup": "Maritime Piracy & EEZ Security Strain",
+    "region": "East Africa",
+    "bloc": "African Group",
+    "tier": "Observer",
+    "reason": "Vast Indian Ocean exclusive economic zone exceeds small-state naval capacity against piracy and trafficking.",
+    "rationale": "Vast Indian Ocean exclusive economic zone exceeds small-state naval capacity against piracy and trafficking.",
+    "topics": [
+      "maritime piracy",
+      "eez security",
+      "indian ocean",
+      "small state",
+      "navy"
+    ]
+  },
+  {
+    "id": "disec-bs",
+    "country": "Bahamas",
+    "isoCode": "BS",
+    "committee": "DISEC",
+    "topicGroup": "Maritime Security & Arms Trafficking",
+    "region": "Caribbean",
+    "bloc": "GRULAC",
+    "tier": "Observer",
+    "reason": "Porous archipelagic borders expose the state to illicit small-arms trafficking and transnational maritime-security strain.",
+    "rationale": "Porous archipelagic borders expose the state to illicit small-arms trafficking and transnational maritime-security strain.",
+    "topics": [
+      "arms trafficking",
+      "maritime security",
+      "small arms",
+      "caribbean",
+      "customs"
+    ]
+  },
+  {
+    "id": "disec-is",
+    "country": "Iceland",
+    "isoCode": "IS",
+    "committee": "DISEC",
+    "topicGroup": "Maritime Surveillance & Defense Deficit",
+    "region": "Northern Europe",
+    "bloc": "Nordic / NATO",
+    "tier": "Observer",
+    "reason": "Zero standing military leaves strategic North Atlantic subsea cables and Arctic routes reliant on allied deterrence.",
+    "rationale": "Zero standing military leaves strategic North Atlantic subsea cables and Arctic routes reliant on allied deterrence.",
+    "topics": [
+      "subsea cables",
+      "arctic security",
+      "nato",
+      "no military",
+      "north atlantic"
+    ]
+  },
+  {
+    "id": "disec-ly",
+    "country": "Libya",
+    "isoCode": "LY",
+    "committee": "DISEC",
+    "topicGroup": "Militia Fragmentation & Arms Embargo",
+    "region": "North Africa",
+    "bloc": "African Group / Arab Group",
+    "tier": "Emerging",
+    "reason": "Competing armed factions, porous desert borders, and rampant weapons-embargo violations define grave instability.",
+    "rationale": "Competing armed factions, porous desert borders, and rampant weapons-embargo violations define grave instability.",
+    "topics": [
+      "arms embargo",
+      "militias",
+      "porous borders",
+      "north africa",
+      "security"
+    ]
+  },
+  {
+    "id": "disec-ch",
+    "country": "Switzerland",
+    "isoCode": "CH",
+    "committee": "DISEC",
+    "topicGroup": "Neutrality, Export Controls & Re-Export",
+    "region": "Western Europe",
+    "bloc": "WEOG / Neutral",
+    "tier": "Major Power",
+    "reason": "Tight arms re-export debates and critical defense-procurement gaps challenge Switzerland's modern security posture.",
+    "rationale": "Tight arms re-export debates and critical defense-procurement gaps challenge Switzerland's modern security posture.",
+    "topics": [
+      "arms re-export",
+      "neutrality",
+      "export controls",
+      "dual-use",
+      "geneva"
+    ]
+  },
+  {
+    "id": "disec-mz",
+    "country": "Mozambique",
+    "isoCode": "MZ",
+    "committee": "DISEC",
+    "topicGroup": "Northern Insurgency & Armed Instability",
+    "region": "Southern Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Ongoing Cabo Delgado insurgency, civilian displacement, and counter-terror defense burdens define key security gaps.",
+    "rationale": "Ongoing Cabo Delgado insurgency, civilian displacement, and counter-terror defense burdens define key security gaps.",
+    "topics": [
+      "cabo delgado",
+      "insurgency",
+      "displacement",
+      "defense burden",
+      "africa"
+    ]
+  },
+  {
+    "id": "disec-co",
+    "country": "Colombia",
+    "isoCode": "CO",
+    "committee": "DISEC",
+    "topicGroup": "Post-Conflict Armed Groups & Illicit Arms",
+    "region": "South America",
+    "bloc": "GRULAC",
+    "tier": "Regional",
+    "reason": "Residual armed factions, cross-border smuggling, and high defense commitments sustain major security-sector deficits.",
+    "rationale": "Residual armed factions, cross-border smuggling, and high defense commitments sustain major security-sector deficits.",
+    "topics": [
+      "armed factions",
+      "illicit arms",
+      "post-conflict",
+      "peace process",
+      "grulac"
+    ]
+  },
+  {
+    "id": "disec-ba",
+    "country": "Bosnia and Herzegovina",
+    "isoCode": "BA",
+    "committee": "DISEC",
+    "topicGroup": "Post-Conflict Security & Arms Stockpiles",
+    "region": "Southeastern Europe",
+    "bloc": "Eastern European Group",
+    "tier": "Emerging",
+    "reason": "Fragmented security governance, aging surplus arms depots, and unresolved ethnic tensions weigh heavily on stability.",
+    "rationale": "Fragmented security governance, aging surplus arms depots, and unresolved ethnic tensions weigh heavily on stability.",
+    "topics": [
+      "post-conflict",
+      "arms stockpiles",
+      "security governance",
+      "balkans",
+      "stability"
+    ]
+  },
+  {
+    "id": "disec-sy",
+    "country": "Syrian Arab Republic",
+    "isoCode": "SY",
+    "committee": "DISEC",
+    "topicGroup": "Protracted Conflict & Arms Saturation",
+    "region": "Middle East",
+    "bloc": "Arab Group",
+    "tier": "Emerging",
+    "reason": "Over a decade of multi-actor conflict, illicit weapons saturation, and fragile ceasefire lines define severe insecurity.",
+    "rationale": "Over a decade of multi-actor conflict, illicit weapons saturation, and fragile ceasefire lines define severe insecurity.",
+    "topics": [
+      "multi-actor war",
+      "weapons saturation",
+      "ceasefire",
+      "arab group",
+      "security"
+    ]
+  },
+  {
+    "id": "disec-ye",
+    "country": "Yemen",
+    "isoCode": "YE",
+    "committee": "DISEC",
+    "topicGroup": "Protracted War & Drone Proliferation",
+    "region": "Middle East",
+    "bloc": "Arab Group",
+    "tier": "Emerging",
+    "reason": "Devastating multi-year conflict, Red Sea maritime attacks, and dual-use drone smuggling define an extreme security crisis.",
+    "rationale": "Devastating multi-year conflict, Red Sea maritime attacks, and dual-use drone smuggling define an extreme security crisis.",
+    "topics": [
+      "red sea security",
+      "drone smuggling",
+      "civil war",
+      "arms embargo",
+      "middle east"
+    ]
+  },
+  {
+    "id": "disec-cm",
+    "country": "Cameroon",
+    "isoCode": "CM",
+    "committee": "DISEC",
+    "topicGroup": "Regional Conflict & Armed Fragmentation",
+    "region": "Central Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Ongoing separatist violence and Lake Chad insurgency create sustained security strain and internal displacement.",
+    "rationale": "Ongoing separatist violence and Lake Chad insurgency create sustained security strain and internal displacement.",
+    "topics": [
+      "regional conflict",
+      "lake chad",
+      "small arms",
+      "displacement",
+      "security"
+    ]
+  },
+  {
+    "id": "disec-jp",
+    "country": "Japan",
+    "isoCode": "JP",
+    "committee": "DISEC",
+    "topicGroup": "Regional Deterrence & Export Controls",
+    "region": "East Asia",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Major Power",
+    "reason": "Intensifying regional security pressures and upstream semiconductor export-control duties shape acute defense needs.",
+    "rationale": "Intensifying regional security pressures and upstream semiconductor export-control duties shape acute defense needs.",
+    "topics": [
+      "deterrence",
+      "lithography",
+      "export controls",
+      "dual-use",
+      "east asia"
+    ]
+  },
+  {
+    "id": "disec-ne",
+    "country": "Niger",
+    "isoCode": "NE",
+    "committee": "DISEC",
+    "topicGroup": "Sahel Insurgency & Fragile Security",
+    "region": "West Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Cross-border jihadist threats, fragile governance, and porous desert frontiers drive severe security burdens.",
+    "rationale": "Cross-border jihadist threats, fragile governance, and porous desert frontiers drive severe security burdens.",
+    "topics": [
+      "sahel",
+      "jihadist threats",
+      "desert borders",
+      "defense needs",
+      "fragile state"
+    ]
+  },
+  {
+    "id": "disec-nl",
+    "country": "Netherlands",
+    "isoCode": "NL",
+    "committee": "DISEC",
+    "topicGroup": "Semiconductor Export-Control Exposure",
+    "region": "Western Europe",
+    "bloc": "European Union / WEOG",
+    "tier": "Regional",
+    "reason": "Home to critical EUV lithography tech, facing acute dual-use proliferation and European deterrence pressures.",
+    "rationale": "Home to critical EUV lithography tech, facing acute dual-use proliferation and European deterrence pressures.",
+    "topics": [
+      "euv lithography",
+      "export controls",
+      "dual-use",
+      "reaim",
+      "nato"
+    ]
+  },
+  {
+    "id": "disec-bf",
+    "country": "Burkina Faso",
+    "isoCode": "BF",
+    "committee": "DISEC",
+    "topicGroup": "Severe Insurgency & Fragile Security",
+    "region": "West Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Widespread Sahel insurgency, territorial loss, and rising defense burdens define an acute national-security crisis.",
+    "rationale": "Widespread Sahel insurgency, territorial loss, and rising defense burdens define an acute national-security crisis.",
+    "topics": [
+      "sahel",
+      "insurgency",
+      "fragile state",
+      "small arms",
+      "defense needs"
+    ]
+  },
+  {
+    "id": "disec-ml",
+    "country": "Mali",
+    "isoCode": "ML",
+    "committee": "DISEC",
+    "topicGroup": "Severe Sahel Conflict & Insecurity",
+    "region": "West Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Expanding insurgent control, weak state reach, and surging illicit-arms flows drive a critical security deficit.",
+    "rationale": "Expanding insurgent control, weak state reach, and surging illicit-arms flows drive a critical security deficit.",
+    "topics": [
+      "sahel conflict",
+      "insurgency",
+      "illicit arms",
+      "fragile state",
+      "security"
+    ]
+  },
+  {
+    "id": "disec-lb",
+    "country": "Lebanon",
+    "isoCode": "LB",
+    "committee": "DISEC",
+    "topicGroup": "Severe Security & Armed-Faction Crisis",
+    "region": "Middle East",
+    "bloc": "Arab Group",
+    "tier": "Emerging",
+    "reason": "Cross-border hostilities, armed non-state groups, and fiscal collapse crippling state forces create acute security peril.",
+    "rationale": "Cross-border hostilities, armed non-state groups, and fiscal collapse crippling state forces create acute security peril.",
+    "topics": [
+      "armed groups",
+      "cross-border conflict",
+      "state forces",
+      "arab group",
+      "security"
+    ]
+  },
+  {
+    "id": "disec-kn",
+    "country": "Saint Kitts and Nevis",
+    "isoCode": "KN",
+    "committee": "DISEC",
+    "topicGroup": "Small-State Firearms Crime & Smuggling",
+    "region": "Caribbean",
+    "bloc": "GRULAC",
+    "tier": "Observer",
+    "reason": "Elevated per-capita firearms violence and limited coastal interdiction capacity strain domestic public security.",
+    "rationale": "Elevated per-capita firearms violence and limited coastal interdiction capacity strain domestic public security.",
+    "topics": [
+      "firearms crime",
+      "coastal security",
+      "small arms",
+      "caribbean",
+      "smuggling"
+    ]
+  },
+  {
+    "id": "disec-lt",
+    "country": "Lithuania",
+    "isoCode": "LT",
+    "committee": "DISEC",
+    "topicGroup": "Strategic Corridor & Defense Readiness",
+    "region": "Northern Europe",
+    "bloc": "European Union / NATO",
+    "tier": "Regional",
+    "reason": "Heightened Baltic security stakes and dual-use sanctions evasion drive urgent defense-modernization spending.",
+    "rationale": "Heightened Baltic security stakes and dual-use sanctions evasion drive urgent defense-modernization spending.",
+    "topics": [
+      "baltic corridor",
+      "export controls",
+      "defense readiness",
+      "nato",
+      "security"
+    ]
+  },
+  {
+    "id": "disec-cr",
+    "country": "Costa Rica",
+    "isoCode": "CR",
+    "committee": "DISEC",
+    "topicGroup": "Transnational Arms & Security Pressure",
+    "region": "Central America",
+    "bloc": "GRULAC",
+    "tier": "Regional",
+    "reason": "Despite having no standing army, surging firearms trafficking and regional security spillovers strain civilian policing.",
+    "rationale": "Despite having no standing army, surging firearms trafficking and regional security spillovers strain civilian policing.",
+    "topics": [
+      "arms trafficking",
+      "demilitarized state",
+      "policing",
+      "central america",
+      "security"
+    ]
+  },
+  {
+    "id": "disec-mm",
+    "country": "Myanmar",
+    "isoCode": "MM",
+    "committee": "DISEC",
+    "topicGroup": "Widespread Civil War & Arms Flows",
+    "region": "Southeast Asia",
+    "bloc": "ASEAN / Asia-Pacific",
+    "tier": "Emerging",
+    "reason": "Escalating nationwide armed conflict, airstrikes, and illicit dual-use drone/arms supply mark a severe security crisis.",
+    "rationale": "Escalating nationwide armed conflict, airstrikes, and illicit dual-use drone/arms supply mark a severe security crisis.",
+    "topics": [
+      "civil war",
+      "arms flows",
+      "airstrikes",
+      "dual-use",
+      "asean"
+    ]
+  },
+  {
+    "id": "unhrc-ug",
+    "country": "Uganda",
+    "isoCode": "UG",
+    "committee": "UNHRC",
+    "topicGroup": "Anti-Minority Laws & Civic Restrictions",
+    "region": "East Africa",
+    "bloc": "African Group",
+    "tier": "Regional",
+    "reason": "Punitive laws targeting minorities, opposition arrests, and NGO suspensions drive sharp human-rights deficits.",
+    "rationale": "Punitive laws targeting minorities, opposition arrests, and NGO suspensions drive sharp human-rights deficits.",
+    "topics": [
+      "minority rights",
+      "ngo suspensions",
+      "opposition arrests",
+      "east africa",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-mr",
+    "country": "Mauritania",
+    "isoCode": "MR",
+    "committee": "UNHRC",
+    "topicGroup": "Anti-Slavery & Minority Rights Gaps",
+    "region": "West Africa",
+    "bloc": "African Group / Arab Group",
+    "tier": "Emerging",
+    "reason": "Weak enforcement against hereditary slavery practices and systemic marginalization remain the sharpest rights deficits.",
+    "rationale": "Weak enforcement against hereditary slavery practices and systemic marginalization remain the sharpest rights deficits.",
+    "topics": [
+      "anti-slavery",
+      "marginalization",
+      "enforcement",
+      "west africa",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-kz",
+    "country": "Kazakhstan",
+    "isoCode": "KZ",
+    "committee": "UNHRC",
+    "topicGroup": "Assembly Rights & Protest Accountability",
+    "region": "Central Asia",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Regional",
+    "reason": "Limits on peaceful assembly, political-pluralism barriers, and unresolved protest-crackdown inquiries dominate rights gaps.",
+    "rationale": "Limits on peaceful assembly, political-pluralism barriers, and unresolved protest-crackdown inquiries dominate rights gaps.",
+    "topics": [
+      "assembly rights",
+      "political pluralism",
+      "accountability",
+      "central asia",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-nr",
+    "country": "Nauru",
+    "isoCode": "NR",
+    "committee": "UNHRC",
+    "topicGroup": "Asylum Detention & Transparency Deficit",
+    "region": "Oceania",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Observer",
+    "reason": "Offshore asylum-detention conditions and restricted independent monitor access drive persistent UNHRC criticism.",
+    "rationale": "Offshore asylum-detention conditions and restricted independent monitor access drive persistent UNHRC criticism.",
+    "topics": [
+      "asylum detention",
+      "monitor access",
+      "transparency",
+      "pacific",
+      "rights"
+    ]
+  },
+  {
+    "id": "unhrc-hr",
+    "country": "Croatia",
+    "isoCode": "HR",
+    "committee": "UNHRC",
+    "topicGroup": "Border-Asylum & Minority Rights Gaps",
+    "region": "Southeastern Europe",
+    "bloc": "European Union",
+    "tier": "Regional",
+    "reason": "EU external-border pushback allegations and minority-integration challenges drive ongoing rights-council scrutiny.",
+    "rationale": "EU external-border pushback allegations and minority-integration challenges drive ongoing rights-council scrutiny.",
+    "topics": [
+      "asylum rights",
+      "border oversight",
+      "minority rights",
+      "eu",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-zw",
+    "country": "Zimbabwe",
+    "isoCode": "ZW",
+    "committee": "UNHRC",
+    "topicGroup": "Civic Crackdown & Election-Rights Gaps",
+    "region": "Southern Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Punitive NGO legislation, opposition intimidation, and compromised judicial independence drive severe rights deficits.",
+    "rationale": "Punitive NGO legislation, opposition intimidation, and compromised judicial independence drive severe rights deficits.",
+    "topics": [
+      "ngo law",
+      "opposition rights",
+      "judicial bias",
+      "southern africa",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-bi",
+    "country": "Burundi",
+    "isoCode": "BI",
+    "committee": "UNHRC",
+    "topicGroup": "Civic Repression & Impunity Deficit",
+    "region": "East Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Shrinking civic space, arbitrary detentions, and weak accountability for rights abuses mark severe UNHRC deficits.",
+    "rationale": "Shrinking civic space, arbitrary detentions, and weak accountability for rights abuses mark severe UNHRC deficits.",
+    "topics": [
+      "arbitrary detention",
+      "civic space",
+      "impunity",
+      "east africa",
+      "upr"
+    ]
+  },
+  {
+    "id": "unhrc-bh",
+    "country": "Bahrain",
+    "isoCode": "BH",
+    "committee": "UNHRC",
+    "topicGroup": "Civic Space & Digital Surveillance",
+    "region": "Middle East",
+    "bloc": "Arab Group / Asia-Pacific",
+    "tier": "Emerging",
+    "reason": "Restrictions on political opposition, assembly rights, and targeted digital surveillance dominate human-rights deficits.",
+    "rationale": "Restrictions on political opposition, assembly rights, and targeted digital surveillance dominate human-rights deficits.",
+    "topics": [
+      "civic space",
+      "digital surveillance",
+      "assembly rights",
+      "spyware",
+      "arab group"
+    ]
+  },
+  {
+    "id": "unhrc-ge",
+    "country": "Georgia",
+    "isoCode": "GE",
+    "committee": "UNHRC",
+    "topicGroup": "Civic Space & Foreign-Agent Law Debates",
+    "region": "South Caucasus",
+    "bloc": "Eastern European Group",
+    "tier": "Regional",
+    "reason": "Contested foreign-influence legislation, protest policing, and judicial polarization threaten core civil liberties.",
+    "rationale": "Contested foreign-influence legislation, protest policing, and judicial polarization threaten core civil liberties.",
+    "topics": [
+      "civic space",
+      "foreign agent law",
+      "judicial independence",
+      "caucasus",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-uz",
+    "country": "Uzbekistan",
+    "isoCode": "UZ",
+    "committee": "UNHRC",
+    "topicGroup": "Civic Space & Reform-Execution Gaps",
+    "region": "Central Asia",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Emerging",
+    "reason": "Incomplete legal reforms, limits on political opposition, and blogger prosecutions continue to challenge civil liberties.",
+    "rationale": "Incomplete legal reforms, limits on political opposition, and blogger prosecutions continue to challenge civil liberties.",
+    "topics": [
+      "civic space",
+      "opposition limits",
+      "blogger trials",
+      "central asia",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-sa",
+    "country": "Saudi Arabia",
+    "isoCode": "SA",
+    "committee": "UNHRC",
+    "topicGroup": "Civic Space, Executions & Surveillance",
+    "region": "Middle East",
+    "bloc": "Arab Group / Asia-Pacific",
+    "tier": "Regional",
+    "reason": "Severe curbs on dissent, capital-punishment rates, and pervasive digital monitoring dominate rights scrutiny.",
+    "rationale": "Severe curbs on dissent, capital-punishment rates, and pervasive digital monitoring dominate rights scrutiny.",
+    "topics": [
+      "dissent curbs",
+      "digital monitoring",
+      "capital punishment",
+      "arab group",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-ir",
+    "country": "Iran",
+    "isoCode": "IR",
+    "committee": "UNHRC",
+    "topicGroup": "Civil-Liberties & Women's Rights Crackdown",
+    "region": "Middle East",
+    "bloc": "Non-Aligned Movement",
+    "tier": "Regional",
+    "reason": "Systemic enforcement of strict dress/assembly laws, mass detentions, and digital censorship drive severe rights deficits.",
+    "rationale": "Systemic enforcement of strict dress/assembly laws, mass detentions, and digital censorship drive severe rights deficits.",
+    "topics": [
+      "civil liberties",
+      "assembly crackdown",
+      "detentions",
+      "censorship",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-bd",
+    "country": "Bangladesh",
+    "isoCode": "BD",
+    "committee": "UNHRC",
+    "topicGroup": "Emergency Laws & Civil-Liberties Deficit",
+    "region": "South Asia",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Emerging",
+    "reason": "Cyber-security statutes, telecom shutdowns during unrest, and accountability gaps strain fundamental civil liberties.",
+    "rationale": "Cyber-security statutes, telecom shutdowns during unrest, and accountability gaps strain fundamental civil liberties.",
+    "topics": [
+      "digital security",
+      "civil liberties",
+      "internet shutdowns",
+      "accountability",
+      "south asia"
+    ]
+  },
+  {
+    "id": "unhrc-ca",
+    "country": "Canada",
+    "isoCode": "CA",
+    "committee": "UNHRC",
+    "topicGroup": "Indigenous Equity & Privacy Oversight",
+    "region": "North America",
+    "bloc": "WEOG",
+    "tier": "Regional",
+    "reason": "Structural inequalities affecting Indigenous communities and judicial safeguards for intelligence data remain key deficits.",
+    "rationale": "Structural inequalities affecting Indigenous communities and judicial safeguards for intelligence data remain key deficits.",
+    "topics": [
+      "indigenous rights",
+      "privacy oversight",
+      "equity",
+      "iccpr",
+      "weog"
+    ]
+  },
+  {
+    "id": "unhrc-au",
+    "country": "Australia",
+    "isoCode": "AU",
+    "committee": "UNHRC",
+    "topicGroup": "Indigenous Rights & Asylum Oversight Gaps",
+    "region": "Oceania",
+    "bloc": "WEOG",
+    "tier": "Regional",
+    "reason": "Persistent Indigenous incarceration disparities and offshore asylum-detention policies remain key UNHRC scrutiny areas.",
+    "rationale": "Persistent Indigenous incarceration disparities and offshore asylum-detention policies remain key UNHRC scrutiny areas.",
+    "topics": [
+      "indigenous rights",
+      "asylum policy",
+      "detention oversight",
+      "iccpr",
+      "weog"
+    ]
+  },
+  {
+    "id": "unhrc-al",
+    "country": "Albania",
+    "isoCode": "AL",
+    "committee": "UNHRC",
+    "topicGroup": "Judicial & Anti-Corruption Rights Gaps",
+    "region": "Southeastern Europe",
+    "bloc": "Eastern European Group",
+    "tier": "Emerging",
+    "reason": "Ongoing judicial-independence reforms, minority protections, and corruption-related accountability gaps challenge civil rights.",
+    "rationale": "Ongoing judicial-independence reforms, minority protections, and corruption-related accountability gaps challenge civil rights.",
+    "topics": [
+      "judicial reform",
+      "rule of law",
+      "corruption",
+      "minority rights",
+      "upr"
+    ]
+  },
+  {
+    "id": "unhrc-tn",
+    "country": "Tunisia",
+    "isoCode": "TN",
+    "committee": "UNHRC",
+    "topicGroup": "Judicial Independence & Decree Powers",
+    "region": "North Africa",
+    "bloc": "African Group / Arab Group",
+    "tier": "Emerging",
+    "reason": "Executive consolidation, judicial dismissals, and cyber-decree prosecutions have sharply eroded post-2011 civil rights.",
+    "rationale": "Executive consolidation, judicial dismissals, and cyber-decree prosecutions have sharply eroded post-2011 civil rights.",
+    "topics": [
+      "judicial erosion",
+      "executive decrees",
+      "cyber law",
+      "north africa",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-qa",
+    "country": "Qatar",
+    "isoCode": "QA",
+    "committee": "UNHRC",
+    "topicGroup": "Migrant-Labor Protections & Civic Limits",
+    "region": "Middle East",
+    "bloc": "Arab Group",
+    "tier": "Regional",
+    "reason": "Enforcing migrant-worker safety reforms and expanding freedom of association remain the primary rights deficits.",
+    "rationale": "Enforcing migrant-worker safety reforms and expanding freedom of association remain the primary rights deficits.",
+    "topics": [
+      "migrant workers",
+      "labor reform",
+      "civic space",
+      "arab group",
+      "rights"
+    ]
+  },
+  {
+    "id": "unhrc-pa",
+    "country": "Panama",
+    "isoCode": "PA",
+    "committee": "UNHRC",
+    "topicGroup": "Migration-Corridor Rights & Accountability",
+    "region": "Central America",
+    "bloc": "GRULAC",
+    "tier": "Regional",
+    "reason": "Extreme humanitarian and rights risks along the Darién transit corridor strain protection and policing oversight.",
+    "rationale": "Extreme humanitarian and rights risks along the Darién transit corridor strain protection and policing oversight.",
+    "topics": [
+      "migration corridor",
+      "darien gap",
+      "rights protection",
+      "grulac",
+      "oversight"
+    ]
+  },
+  {
+    "id": "unhrc-bn",
+    "country": "Brunei Darussalam",
+    "isoCode": "BN",
+    "committee": "UNHRC",
+    "topicGroup": "Penal Code & Expression Restrictions",
+    "region": "Southeast Asia",
+    "bloc": "ASEAN / Asia-Pacific",
+    "tier": "Observer",
+    "reason": "Strict legal limits on expression, minority protections, and corporal-penalty statutes dominate rights scrutiny.",
+    "rationale": "Strict legal limits on expression, minority protections, and corporal-penalty statutes dominate rights scrutiny.",
+    "topics": [
+      "expression limits",
+      "minority rights",
+      "penal code",
+      "asean",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-cl",
+    "country": "Chile",
+    "isoCode": "CL",
+    "committee": "UNHRC",
+    "topicGroup": "Policing Reform & Indigenous Rights",
+    "region": "South America",
+    "bloc": "GRULAC",
+    "tier": "Regional",
+    "reason": "Unresolved policing-accountability reforms, Mapuche land disputes, and automated-surveillance rules remain central rights issues.",
+    "rationale": "Unresolved policing-accountability reforms, Mapuche land disputes, and automated-surveillance rules remain central rights issues.",
+    "topics": [
+      "policing reform",
+      "indigenous land",
+      "surveillance",
+      "grulac",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-kh",
+    "country": "Cambodia",
+    "isoCode": "KH",
+    "committee": "UNHRC",
+    "topicGroup": "Political Space & Civic-Rights Erosion",
+    "region": "Southeast Asia",
+    "bloc": "ASEAN / Asia-Pacific",
+    "tier": "Emerging",
+    "reason": "Dissolution of opposition parties, NGO restrictions, and judicial subordination represent core human-rights deficits.",
+    "rationale": "Dissolution of opposition parties, NGO restrictions, and judicial subordination represent core human-rights deficits.",
+    "topics": [
+      "civic space",
+      "opposition rights",
+      "judicial independence",
+      "asean",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-lk",
+    "country": "Sri Lanka",
+    "isoCode": "LK",
+    "committee": "UNHRC",
+    "topicGroup": "Post-War Accountability & Emergency Laws",
+    "region": "South Asia",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Emerging",
+    "reason": "Delayed post-conflict accountability, sweeping security laws, and online-safety restrictions lead UNHRC deficits.",
+    "rationale": "Delayed post-conflict accountability, sweeping security laws, and online-safety restrictions lead UNHRC deficits.",
+    "topics": [
+      "post-war justice",
+      "emergency laws",
+      "online safety",
+      "south asia",
+      "upr"
+    ]
+  },
+  {
+    "id": "unhrc-pe",
+    "country": "Peru",
+    "isoCode": "PE",
+    "committee": "UNHRC",
+    "topicGroup": "Protest Policing & Rights Accountability",
+    "region": "South America",
+    "bloc": "GRULAC",
+    "tier": "Regional",
+    "reason": "Deadly crackdowns on protests, fragile judicial independence, and unresolved indigenous-rights grievances lead UNHRC scrutiny.",
+    "rationale": "Deadly crackdowns on protests, fragile judicial independence, and unresolved indigenous-rights grievances lead UNHRC scrutiny.",
+    "topics": [
+      "protest policing",
+      "accountability",
+      "indigenous rights",
+      "grulac",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-id",
+    "country": "Indonesia",
+    "isoCode": "ID",
+    "committee": "UNHRC",
+    "topicGroup": "Regional Rights & Cyber-Law Limits",
+    "region": "Southeast Asia",
+    "bloc": "ASEAN / Asia-Pacific",
+    "tier": "Major Power",
+    "reason": "Broad electronic-information defamation clauses and unresolved regional accountability cases challenge civil liberties.",
+    "rationale": "Broad electronic-information defamation clauses and unresolved regional accountability cases challenge civil liberties.",
+    "topics": [
+      "cyber laws",
+      "accountability",
+      "defamation",
+      "asean",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-kp",
+    "country": "Democratic People's Republic of Korea",
+    "isoCode": "KP",
+    "committee": "UNHRC",
+    "topicGroup": "Severe Human-Rights & Detention Crisis",
+    "region": "East Asia",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Observer",
+    "reason": "Systemic deprivation of civil liberties, forced labor, and severe detention conditions mark an extreme rights crisis.",
+    "rationale": "Systemic deprivation of civil liberties, forced labor, and severe detention conditions mark an extreme rights crisis.",
+    "topics": [
+      "human rights crisis",
+      "detentions",
+      "forced labor",
+      "special rapporteur",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-ar",
+    "country": "Argentina",
+    "isoCode": "AR",
+    "committee": "UNHRC",
+    "topicGroup": "Socioeconomic Rights & Civic Polarization",
+    "region": "South America",
+    "bloc": "GRULAC",
+    "tier": "Regional",
+    "reason": "Severe economic volatility strains social-rights protections, protest policing norms, and public-defender capacity.",
+    "rationale": "Severe economic volatility strains social-rights protections, protest policing norms, and public-defender capacity.",
+    "topics": [
+      "social rights",
+      "protest policing",
+      "economic crisis",
+      "grulac",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-th",
+    "country": "Thailand",
+    "isoCode": "TH",
+    "committee": "UNHRC",
+    "topicGroup": "Speech Laws, Assembly & Civic Space",
+    "region": "Southeast Asia",
+    "bloc": "ASEAN / Asia-Pacific",
+    "tier": "Regional",
+    "reason": "Strict defamation and royal-insult prosecutions alongside curbs on political assembly remain major UNHRC concerns.",
+    "rationale": "Strict defamation and royal-insult prosecutions alongside curbs on political assembly remain major UNHRC concerns.",
+    "topics": [
+      "speech laws",
+      "assembly curbs",
+      "defamation",
+      "asean",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-sv",
+    "country": "El Salvador",
+    "isoCode": "SV",
+    "committee": "UNHRC",
+    "topicGroup": "State of Exception & Due-Process Deficit",
+    "region": "Central America",
+    "bloc": "GRULAC",
+    "tier": "Emerging",
+    "reason": "Prolonged emergency decrees suspending due-process guarantees and mass detentions define its sharpest human-rights deficit.",
+    "rationale": "Prolonged emergency decrees suspending due-process guarantees and mass detentions define its sharpest human-rights deficit.",
+    "topics": [
+      "emergency decree",
+      "due process",
+      "mass detention",
+      "iccpr",
+      "central america"
+    ]
+  },
+  {
+    "id": "unhrc-kw",
+    "country": "Kuwait",
+    "isoCode": "KW",
+    "committee": "UNHRC",
+    "topicGroup": "Statelessness & Migrant-Worker Rights",
+    "region": "Middle East",
+    "bloc": "Arab Group",
+    "tier": "Regional",
+    "reason": "Legal status gaps for stateless Bidun residents and migrant-labor protections remain central UNHRC concerns.",
+    "rationale": "Legal status gaps for stateless Bidun residents and migrant-labor protections remain central UNHRC concerns.",
+    "topics": [
+      "statelessness",
+      "migrant labor",
+      "arab group",
+      "kafala",
+      "human rights"
+    ]
+  },
+  {
+    "id": "unhrc-mu",
+    "country": "Mauritius",
+    "isoCode": "MU",
+    "committee": "UNHRC",
+    "topicGroup": "Surveillance Powers & Civic Oversight",
+    "region": "East Africa",
+    "bloc": "African Group",
+    "tier": "Observer",
+    "reason": "Controversies over telecom interception, social-media restrictions, and judicial transparency challenge civil liberties.",
+    "rationale": "Controversies over telecom interception, social-media restrictions, and judicial transparency challenge civil liberties.",
+    "topics": [
+      "telecom interception",
+      "civic oversight",
+      "transparency",
+      "africa",
+      "privacy"
+    ]
+  },
+  {
+    "id": "unhrc-es",
+    "country": "Spain",
+    "isoCode": "ES",
+    "committee": "UNHRC",
+    "topicGroup": "Surveillance Warrants & Expression Laws",
+    "region": "Southern Europe",
+    "bloc": "European Union / WEOG",
+    "tier": "Regional",
+    "reason": "Commercial spyware controversies and public-security/expression-law reforms remain primary domestic rights debates.",
+    "rationale": "Commercial spyware controversies and public-security/expression-law reforms remain primary domestic rights debates.",
+    "topics": [
+      "spyware warrants",
+      "expression laws",
+      "oversight",
+      "eu",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-ni",
+    "country": "Nicaragua",
+    "isoCode": "NI",
+    "committee": "UNHRC",
+    "topicGroup": "Systemic Civic-Space & Rights Crackdown",
+    "region": "Central America",
+    "bloc": "GRULAC",
+    "tier": "Emerging",
+    "reason": "Mass NGO closures, arbitrary detentions, and revocation of citizenship represent acute human-rights deficits.",
+    "rationale": "Mass NGO closures, arbitrary detentions, and revocation of citizenship represent acute human-rights deficits.",
+    "topics": [
+      "ngo closures",
+      "citizenship loss",
+      "arbitrary detention",
+      "grulac",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "unhrc-ve",
+    "country": "Venezuela",
+    "isoCode": "VE",
+    "committee": "UNHRC",
+    "topicGroup": "Systemic Rights & Democratic Crisis",
+    "region": "South America",
+    "bloc": "GRULAC / Non-Aligned",
+    "tier": "Emerging",
+    "reason": "Mass arbitrary detentions, eroded judicial independence, and severe socioeconomic hardship define acute rights deficits.",
+    "rationale": "Mass arbitrary detentions, eroded judicial independence, and severe socioeconomic hardship define acute rights deficits.",
+    "topics": [
+      "arbitrary detention",
+      "judicial collapse",
+      "socioeconomic crisis",
+      "grulac",
+      "iccpr"
+    ]
+  },
+  {
+    "id": "uncsw-mv",
+    "country": "Maldives",
+    "isoCode": "MV",
+    "committee": "UNCSW",
+    "topicGroup": "Atoll Emergency Obstetric Access Gaps",
+    "region": "South Asia",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Observer",
+    "reason": "Dispersed island atolls force costly sea/air transfers for high-risk deliveries and limit specialist availability.",
+    "rationale": "Dispersed island atolls force costly sea/air transfers for high-risk deliveries and limit specialist availability.",
+    "topics": [
+      "atoll access",
+      "emergency transfer",
+      "specialist gap",
+      "south asia",
+      "maternal"
+    ]
+  },
+  {
+    "id": "uncsw-dm",
+    "country": "Dominica",
+    "isoCode": "DM",
+    "committee": "UNCSW",
+    "topicGroup": "Climate-Exposed Maternal Health Systems",
+    "region": "Caribbean",
+    "bloc": "GRULAC",
+    "tier": "Observer",
+    "reason": "Frequent hurricanes disrupt small-island maternity clinics and exacerbate shortages of specialized obstetric personnel.",
+    "rationale": "Frequent hurricanes disrupt small-island maternity clinics and exacerbate shortages of specialized obstetric personnel.",
+    "topics": [
+      "climate recovery",
+      "maternal clinics",
+      "obstetric staff",
+      "caribbean",
+      "island"
+    ]
+  },
+  {
+    "id": "uncsw-vc",
+    "country": "Saint Vincent and the Grenadines",
+    "isoCode": "VC",
+    "committee": "UNCSW",
+    "topicGroup": "Climate-Vulnerable Maternal Health Care",
+    "region": "Caribbean",
+    "bloc": "GRULAC",
+    "tier": "Observer",
+    "reason": "Volcanic and hurricane shocks disrupt small-island clinics and heighten risks for rural pregnant women.",
+    "rationale": "Volcanic and hurricane shocks disrupt small-island clinics and heighten risks for rural pregnant women.",
+    "topics": [
+      "disaster resilience",
+      "island clinics",
+      "maternal care",
+      "caribbean",
+      "health"
+    ]
+  },
+  {
+    "id": "uncsw-sl",
+    "country": "Sierra Leone",
+    "isoCode": "SL",
+    "committee": "UNCSW",
+    "topicGroup": "Critical Maternal-Mortality Deficit",
+    "region": "West Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Ranks among the worst globally for maternal mortality due to rural clinic gaps, transport delays, and staffing deficits.",
+    "rationale": "Ranks among the worst globally for maternal mortality due to rural clinic gaps, transport delays, and staffing deficits.",
+    "topics": [
+      "maternal mortality",
+      "referral delays",
+      "rural clinics",
+      "west africa",
+      "health"
+    ]
+  },
+  {
+    "id": "uncsw-vu",
+    "country": "Vanuatu",
+    "isoCode": "VU",
+    "committee": "UNCSW",
+    "topicGroup": "Disaster-Disrupted Island Maternal Care",
+    "region": "Oceania",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Observer",
+    "reason": "Severe cyclone exposure and scarce outer-island midwives restrict reliable prenatal and safe-delivery services.",
+    "rationale": "Severe cyclone exposure and scarce outer-island midwives restrict reliable prenatal and safe-delivery services.",
+    "topics": [
+      "cyclone disruption",
+      "outer islands",
+      "midwifery",
+      "pacific",
+      "maternal"
+    ]
+  },
+  {
+    "id": "uncsw-to",
+    "country": "Tonga",
+    "isoCode": "TO",
+    "committee": "UNCSW",
+    "topicGroup": "Disaster-Exposed Health & Gender Safety",
+    "region": "Oceania",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Observer",
+    "reason": "Cyclone/volcano disruptions and limited outer-island obstetric staffing strain safe maternal and women's services.",
+    "rationale": "Cyclone/volcano disruptions and limited outer-island obstetric staffing strain safe maternal and women's services.",
+    "topics": [
+      "climate shocks",
+      "outer islands",
+      "gender safety",
+      "pacific",
+      "maternal"
+    ]
+  },
+  {
+    "id": "uncsw-pg",
+    "country": "Papua New Guinea",
+    "isoCode": "PG",
+    "committee": "UNCSW",
+    "topicGroup": "Extreme Maternal Mortality & Gender Crisis",
+    "region": "Oceania",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Emerging",
+    "reason": "Extreme terrain barriers, severe gender-based violence, and sparse aid posts keep maternal mortality critically high.",
+    "rationale": "Extreme terrain barriers, severe gender-based violence, and sparse aid posts keep maternal mortality critically high.",
+    "topics": [
+      "maternal mortality",
+      "gender violence",
+      "remote terrain",
+      "pacific",
+      "aid posts"
+    ]
+  },
+  {
+    "id": "uncsw-td",
+    "country": "Chad",
+    "isoCode": "TD",
+    "committee": "UNCSW",
+    "topicGroup": "Extreme Maternal-Mortality Deficit",
+    "region": "Central Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Among the highest maternal mortality ratios worldwide due to acute obstetric-staff and rural-clinic shortages.",
+    "rationale": "Among the highest maternal mortality ratios worldwide due to acute obstetric-staff and rural-clinic shortages.",
+    "topics": [
+      "maternal mortality",
+      "obstetric shortage",
+      "rural clinics",
+      "africa",
+      "financing"
+    ]
+  },
+  {
+    "id": "uncsw-gw",
+    "country": "Guinea-Bissau",
+    "isoCode": "GW",
+    "committee": "UNCSW",
+    "topicGroup": "Fragile Maternity Infrastructure Deficit",
+    "region": "West Africa",
+    "bloc": "African Group",
+    "tier": "Observer",
+    "reason": "Underfunded rural clinics and severe midwife shortages sustain one of West Africa's highest maternal mortality rates.",
+    "rationale": "Underfunded rural clinics and severe midwife shortages sustain one of West Africa's highest maternal mortality rates.",
+    "topics": [
+      "maternal mortality",
+      "midwife shortage",
+      "fragile clinics",
+      "west africa",
+      "health"
+    ]
+  },
+  {
+    "id": "uncsw-bb",
+    "country": "Barbados",
+    "isoCode": "BB",
+    "committee": "UNCSW",
+    "topicGroup": "Gender Equality & Health Financing Gaps",
+    "region": "Caribbean",
+    "bloc": "GRULAC",
+    "tier": "Observer",
+    "reason": "Rising non-communicable maternal health risks and fiscal limits on rural/community care shape domestic gender-health gaps.",
+    "rationale": "Rising non-communicable maternal health risks and fiscal limits on rural/community care shape domestic gender-health gaps.",
+    "topics": [
+      "maternal health",
+      "health financing",
+      "gender equity",
+      "caribbean",
+      "public health"
+    ]
+  },
+  {
+    "id": "uncsw-sz",
+    "country": "Eswatini",
+    "isoCode": "SZ",
+    "committee": "UNCSW",
+    "topicGroup": "Gender Inequality & HIV-Maternal Burden",
+    "region": "Southern Africa",
+    "bloc": "African Group",
+    "tier": "Observer",
+    "reason": "High maternal-health risks tied to HIV prevalence and limited rural female representation drive acute gender deficits.",
+    "rationale": "High maternal-health risks tied to HIV prevalence and limited rural female representation drive acute gender deficits.",
+    "topics": [
+      "maternal health",
+      "hiv burden",
+      "rural women",
+      "southern africa",
+      "gender gap"
+    ]
+  },
+  {
+    "id": "uncsw-sm",
+    "country": "San Marino",
+    "isoCode": "SM",
+    "committee": "UNCSW",
+    "topicGroup": "Gender Parity & Equality-Law Modernization",
+    "region": "Southern Europe",
+    "bloc": "WEOG",
+    "tier": "Observer",
+    "reason": "Relative gap centers on women's political/economic representation and modernizing gender-equality protections.",
+    "rationale": "Relative gap centers on women's political/economic representation and modernizing gender-equality protections.",
+    "topics": [
+      "gender parity",
+      "political representation",
+      "europe",
+      "equity",
+      "policy"
+    ]
+  },
+  {
+    "id": "uncsw-uy",
+    "country": "Uruguay",
+    "isoCode": "UY",
+    "committee": "UNCSW",
+    "topicGroup": "Gender Pay & Care-Work Disparities",
+    "region": "South America",
+    "bloc": "GRULAC",
+    "tier": "Regional",
+    "reason": "Despite strong civic and press rankings, persistent wage gaps and unpaid care burdens remain its primary deficit.",
+    "rationale": "Despite strong civic and press rankings, persistent wage gaps and unpaid care burdens remain its primary deficit.",
+    "topics": [
+      "wage gap",
+      "unpaid care",
+      "gender equity",
+      "grulac",
+      "policy"
+    ]
+  },
+  {
+    "id": "uncsw-mc",
+    "country": "Monaco",
+    "isoCode": "MC",
+    "committee": "UNCSW",
+    "topicGroup": "Gender Pay & Political-Leadership Gaps",
+    "region": "Western Europe",
+    "bloc": "WEOG",
+    "tier": "Observer",
+    "reason": "Strong wealth and healthcare contrast with persistent gender pay gaps and low executive-board parity.",
+    "rationale": "Strong wealth and healthcare contrast with persistent gender pay gaps and low executive-board parity.",
+    "topics": [
+      "pay gap",
+      "leadership parity",
+      "europe",
+      "gender equity",
+      "policy"
+    ]
+  },
+  {
+    "id": "uncsw-af",
+    "country": "Afghanistan",
+    "isoCode": "AF",
+    "committee": "UNCSW",
+    "topicGroup": "Gender Rights & Healthcare Access Deficit",
+    "region": "South Asia",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Emerging",
+    "reason": "Severe bans on women's education, employment, and female medical-worker training create acute maternal-care gaps.",
+    "rationale": "Severe bans on women's education, employment, and female medical-worker training create acute maternal-care gaps.",
+    "topics": [
+      "women's education",
+      "maternal care",
+      "female medics",
+      "gender gap",
+      "post-conflict"
+    ]
+  },
+  {
+    "id": "uncsw-bw",
+    "country": "Botswana",
+    "isoCode": "BW",
+    "committee": "UNCSW",
+    "topicGroup": "Gender-Based Violence & Maternal Gaps",
+    "region": "Southern Africa",
+    "bloc": "African Group",
+    "tier": "Regional",
+    "reason": "High rates of gender-based violence and uneven rural obstetric staffing overshadow otherwise stable governance.",
+    "rationale": "High rates of gender-based violence and uneven rural obstetric staffing overshadow otherwise stable governance.",
+    "topics": [
+      "gender violence",
+      "rural obstetrics",
+      "maternal care",
+      "southern africa",
+      "health"
+    ]
+  },
+  {
+    "id": "uncsw-ws",
+    "country": "Samoa",
+    "isoCode": "WS",
+    "committee": "UNCSW",
+    "topicGroup": "Gender-Violence & Rural Health Access",
+    "region": "Oceania",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Observer",
+    "reason": "High rates of domestic violence and limited specialist obstetric care remain leading social-policy deficits.",
+    "rationale": "High rates of domestic violence and limited specialist obstetric care remain leading social-policy deficits.",
+    "topics": [
+      "gender violence",
+      "specialist obstetrics",
+      "pacific",
+      "women's safety",
+      "health"
+    ]
+  },
+  {
+    "id": "uncsw-ng",
+    "country": "Nigeria",
+    "isoCode": "NG",
+    "committee": "UNCSW",
+    "topicGroup": "Global Maternal-Mortality Epicenter",
+    "region": "West Africa",
+    "bloc": "African Group",
+    "tier": "Major Power",
+    "reason": "Records the highest absolute number of preventable maternal deaths globally due to rural clinic and staffing gaps.",
+    "rationale": "Records the highest absolute number of preventable maternal deaths globally due to rural clinic and staffing gaps.",
+    "topics": [
+      "maternal mortality",
+      "rural clinics",
+      "midwifery",
+      "west africa",
+      "cold chain"
+    ]
+  },
+  {
+    "id": "uncsw-gm",
+    "country": "Gambia",
+    "isoCode": "GM",
+    "committee": "UNCSW",
+    "topicGroup": "High Maternal Mortality & FGM Elimination",
+    "region": "West Africa",
+    "bloc": "African Group",
+    "tier": "Observer",
+    "reason": "Elevated maternal mortality and ongoing legal struggles against gender-based harms remain top national deficits.",
+    "rationale": "Elevated maternal mortality and ongoing legal struggles against gender-based harms remain top national deficits.",
+    "topics": [
+      "maternal mortality",
+      "gender protection",
+      "rural clinics",
+      "west africa",
+      "rights"
+    ]
+  },
+  {
+    "id": "uncsw-gn",
+    "country": "Guinea",
+    "isoCode": "GN",
+    "committee": "UNCSW",
+    "topicGroup": "High Maternal Mortality & Girls' Education",
+    "region": "West Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Low rural skilled-birth coverage and wide gender gaps in secondary schooling drive severe UNCSW deficits.",
+    "rationale": "Low rural skilled-birth coverage and wide gender gaps in secondary schooling drive severe UNCSW deficits.",
+    "topics": [
+      "maternal mortality",
+      "girls' education",
+      "rural births",
+      "west africa",
+      "equity"
+    ]
+  },
+  {
+    "id": "uncsw-tl",
+    "country": "Timor-Leste",
+    "isoCode": "TL",
+    "committee": "UNCSW",
+    "topicGroup": "High Maternal Mortality & Nutrition Gap",
+    "region": "Southeast Asia",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Observer",
+    "reason": "Severe maternal malnutrition, remote mountain terrain, and limited rural health staff drive acute UNCSW needs.",
+    "rationale": "Severe maternal malnutrition, remote mountain terrain, and limited rural health staff drive acute UNCSW needs.",
+    "topics": [
+      "maternal nutrition",
+      "mountain access",
+      "rural health",
+      "timor-leste",
+      "maternal"
+    ]
+  },
+  {
+    "id": "uncsw-ls",
+    "country": "Lesotho",
+    "isoCode": "LS",
+    "committee": "UNCSW",
+    "topicGroup": "High Maternal Mortality & Rural Isolation",
+    "region": "Southern Africa",
+    "bloc": "African Group",
+    "tier": "Observer",
+    "reason": "Mountainous terrain, HIV co-morbidity, and nurse-midwife shortages keep maternal mortality persistently high.",
+    "rationale": "Mountainous terrain, HIV co-morbidity, and nurse-midwife shortages keep maternal mortality persistently high.",
+    "topics": [
+      "maternal mortality",
+      "mountain access",
+      "hiv burden",
+      "southern africa",
+      "health"
+    ]
+  },
+  {
+    "id": "uncsw-ao",
+    "country": "Angola",
+    "isoCode": "AO",
+    "committee": "UNCSW",
+    "topicGroup": "High Rural Maternal-Mortality Priorities",
+    "region": "Southern Africa",
+    "bloc": "African Group",
+    "tier": "Regional",
+    "reason": "High rural maternal mortality and unequal clinic access outside urban corridors drive urgent healthcare deficits.",
+    "rationale": "High rural maternal mortality and unequal clinic access outside urban corridors drive urgent healthcare deficits.",
+    "topics": [
+      "maternal mortality",
+      "rural clinics",
+      "midwifery",
+      "southern africa",
+      "public health"
+    ]
+  },
+  {
+    "id": "uncsw-bo",
+    "country": "Bolivia",
+    "isoCode": "BO",
+    "committee": "UNCSW",
+    "topicGroup": "Indigenous & Highland Maternal-Care Gaps",
+    "region": "South America",
+    "bloc": "GRULAC",
+    "tier": "Emerging",
+    "reason": "Elevated maternal mortality among remote Andean and indigenous women drives persistent healthcare-equity deficits.",
+    "rationale": "Elevated maternal mortality among remote Andean and indigenous women drives persistent healthcare-equity deficits.",
+    "topics": [
+      "indigenous care",
+      "highland access",
+      "maternal health",
+      "midwifery",
+      "grulac"
+    ]
+  },
+  {
+    "id": "uncsw-gt",
+    "country": "Guatemala",
+    "isoCode": "GT",
+    "committee": "UNCSW",
+    "topicGroup": "Indigenous Maternal Health & Equity Gap",
+    "region": "Central America",
+    "bloc": "GRULAC",
+    "tier": "Emerging",
+    "reason": "Deep disparities in language-accessible maternal care and chronic malnutrition disproportionately affect indigenous women.",
+    "rationale": "Deep disparities in language-accessible maternal care and chronic malnutrition disproportionately affect indigenous women.",
+    "topics": [
+      "indigenous mothers",
+      "language access",
+      "malnutrition",
+      "central america",
+      "health"
+    ]
+  },
+  {
+    "id": "uncsw-sr",
+    "country": "Suriname",
+    "isoCode": "SR",
+    "committee": "UNCSW",
+    "topicGroup": "Interior Maternal-Care & Equity Deficit",
+    "region": "South America",
+    "bloc": "GRULAC",
+    "tier": "Observer",
+    "reason": "Remote interior indigenous and Maroon communities face steep transport barriers to safe prenatal and delivery care.",
+    "rationale": "Remote interior indigenous and Maroon communities face steep transport barriers to safe prenatal and delivery care.",
+    "topics": [
+      "interior access",
+      "indigenous care",
+      "prenatal gap",
+      "grulac",
+      "maternal"
+    ]
+  },
+  {
+    "id": "uncsw-km",
+    "country": "Comoros",
+    "isoCode": "KM",
+    "committee": "UNCSW",
+    "topicGroup": "Island Maternal Care & Poverty Gap",
+    "region": "East Africa",
+    "bloc": "African Group",
+    "tier": "Observer",
+    "reason": "High poverty and scarce obstetric specialists across remote islands perpetuate preventable maternal deaths.",
+    "rationale": "High poverty and scarce obstetric specialists across remote islands perpetuate preventable maternal deaths.",
+    "topics": [
+      "maternal care",
+      "island poverty",
+      "midwifery",
+      "east africa",
+      "health"
+    ]
+  },
+  {
+    "id": "uncsw-st",
+    "country": "Sao Tome and Principe",
+    "isoCode": "ST",
+    "committee": "UNCSW",
+    "topicGroup": "Island Poverty & Maternal Supply Gaps",
+    "region": "Central Africa",
+    "bloc": "African Group",
+    "tier": "Observer",
+    "reason": "Limited domestic health funding and medical-supply shortages hamper safe obstetric care across both islands.",
+    "rationale": "Limited domestic health funding and medical-supply shortages hamper safe obstetric care across both islands.",
+    "topics": [
+      "supply shortages",
+      "island health",
+      "maternal care",
+      "africa",
+      "financing"
+    ]
+  },
+  {
+    "id": "uncsw-cv",
+    "country": "Cabo Verde",
+    "isoCode": "CV",
+    "committee": "UNCSW",
+    "topicGroup": "Island Referral & Maternal Health Access",
+    "region": "West Africa",
+    "bloc": "African Group",
+    "tier": "Observer",
+    "reason": "Inter-island transport gaps delay emergency obstetric referrals for mothers living outside main population islands.",
+    "rationale": "Inter-island transport gaps delay emergency obstetric referrals for mothers living outside main population islands.",
+    "topics": [
+      "island access",
+      "obstetric referrals",
+      "maternal health",
+      "west africa",
+      "equity"
+    ]
+  },
+  {
+    "id": "uncsw-pw",
+    "country": "Palau",
+    "isoCode": "PW",
+    "committee": "UNCSW",
+    "topicGroup": "Island Specialist & Maternal Health Gap",
+    "region": "Oceania",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Observer",
+    "reason": "Tiny island population depends on costly off-island medical evacuations for complex obstetric and maternal emergencies.",
+    "rationale": "Tiny island population depends on costly off-island medical evacuations for complex obstetric and maternal emergencies.",
+    "topics": [
+      "off-island referral",
+      "obstetric emergency",
+      "pacific",
+      "maternal care",
+      "health"
+    ]
+  },
+  {
+    "id": "uncsw-ci",
+    "country": "Côte d'Ivoire",
+    "isoCode": "CI",
+    "committee": "UNCSW",
+    "topicGroup": "Maternal Mortality & Gender Literacy Gap",
+    "region": "West Africa",
+    "bloc": "African Group",
+    "tier": "Regional",
+    "reason": "Persistently high maternal mortality ratios and lower female literacy in rural north remain acute social deficits.",
+    "rationale": "Persistently high maternal mortality ratios and lower female literacy in rural north remain acute social deficits.",
+    "topics": [
+      "maternal mortality",
+      "female literacy",
+      "rural health",
+      "west africa",
+      "gender equity"
+    ]
+  },
+  {
+    "id": "uncsw-do",
+    "country": "Dominican Republic",
+    "isoCode": "DO",
+    "committee": "UNCSW",
+    "topicGroup": "Maternal Mortality & Migrant Care Gaps",
+    "region": "Caribbean",
+    "bloc": "GRULAC",
+    "tier": "Regional",
+    "reason": "Disproportionately high maternal deaths among rural and migrant women reveal urgent equity and hospital-care deficits.",
+    "rationale": "Disproportionately high maternal deaths among rural and migrant women reveal urgent equity and hospital-care deficits.",
+    "topics": [
+      "maternal mortality",
+      "migrant care",
+      "hospital equity",
+      "caribbean",
+      "health"
+    ]
+  },
+  {
+    "id": "uncsw-np",
+    "country": "Nepal",
+    "isoCode": "NP",
+    "committee": "UNCSW",
+    "topicGroup": "Mountain Maternal-Care & Transit Gaps",
+    "region": "South Asia",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Emerging",
+    "reason": "Extreme Himalayan terrain, postpartum hemorrhage risks, and gender disparities sustain high rural maternal needs.",
+    "rationale": "Extreme Himalayan terrain, postpartum hemorrhage risks, and gender disparities sustain high rural maternal needs.",
+    "topics": [
+      "mountain access",
+      "maternal mortality",
+      "midwifery",
+      "south asia",
+      "rural"
+    ]
+  },
+  {
+    "id": "uncsw-mn",
+    "country": "Mongolia",
+    "isoCode": "MN",
+    "committee": "UNCSW",
+    "topicGroup": "Nomadic Rural Maternal-Care Distances",
+    "region": "East Asia",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Observer",
+    "reason": "Harsh winters and vast nomadic steppes complicate emergency transport to skilled maternal-care centers.",
+    "rationale": "Harsh winters and vast nomadic steppes complicate emergency transport to skilled maternal-care centers.",
+    "topics": [
+      "nomadic access",
+      "winter transport",
+      "maternal care",
+      "east asia",
+      "rural"
+    ]
+  },
+  {
+    "id": "uncsw-pt",
+    "country": "Portugal",
+    "isoCode": "PT",
+    "committee": "UNCSW",
+    "topicGroup": "Obstetric-Unit Closures & Pay Equity",
+    "region": "Southern Europe",
+    "bloc": "European Union / WEOG",
+    "tier": "Regional",
+    "reason": "Regional maternity-ward staffing shortages and persistent gender wage gaps represent its sharpest relative deficit.",
+    "rationale": "Regional maternity-ward staffing shortages and persistent gender wage gaps represent its sharpest relative deficit.",
+    "topics": [
+      "maternity staffing",
+      "wage gap",
+      "regional access",
+      "eu",
+      "public health"
+    ]
+  },
+  {
+    "id": "uncsw-fm",
+    "country": "Micronesia",
+    "isoCode": "FM",
+    "committee": "UNCSW",
+    "topicGroup": "Outer-Island Maternal Health Isolation",
+    "region": "Oceania",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Observer",
+    "reason": "Vast ocean distances and scarce outer-island health stations delay life-saving prenatal and obstetric interventions.",
+    "rationale": "Vast ocean distances and scarce outer-island health stations delay life-saving prenatal and obstetric interventions.",
+    "topics": [
+      "outer islands",
+      "prenatal access",
+      "obstetric gap",
+      "pacific",
+      "maternal"
+    ]
+  },
+  {
+    "id": "uncsw-lr",
+    "country": "Liberia",
+    "isoCode": "LR",
+    "committee": "UNCSW",
+    "topicGroup": "Post-Crisis Maternal Mortality Deficit",
+    "region": "West Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Shortages of rural midwives, blood supplies, and paved referral roads keep maternal mortality among the world's highest.",
+    "rationale": "Shortages of rural midwives, blood supplies, and paved referral roads keep maternal mortality among the world's highest.",
+    "topics": [
+      "maternal mortality",
+      "midwife shortage",
+      "referral roads",
+      "west africa",
+      "health"
+    ]
+  },
+  {
+    "id": "uncsw-mh",
+    "country": "Marshall Islands",
+    "isoCode": "MH",
+    "committee": "UNCSW",
+    "topicGroup": "Remote Atoll Health & Nuclear Legacy",
+    "region": "Oceania",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Observer",
+    "reason": "Remote island distances and historic nuclear-legacy health burdens severely strain maternal and women's healthcare.",
+    "rationale": "Remote island distances and historic nuclear-legacy health burdens severely strain maternal and women's healthcare.",
+    "topics": [
+      "nuclear legacy",
+      "remote atolls",
+      "maternal care",
+      "pacific",
+      "health"
+    ]
+  },
+  {
+    "id": "uncsw-ki",
+    "country": "Kiribati",
+    "isoCode": "KI",
+    "committee": "UNCSW",
+    "topicGroup": "Remote Atoll Maternal-Care Isolation",
+    "region": "Oceania",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Observer",
+    "reason": "Widely scattered atolls and limited clinical capacity severely constrain timely skilled obstetric care and referrals.",
+    "rationale": "Widely scattered atolls and limited clinical capacity severely constrain timely skilled obstetric care and referrals.",
+    "topics": [
+      "remote atolls",
+      "obstetric care",
+      "climate isolation",
+      "pacific",
+      "maternal"
+    ]
+  },
+  {
+    "id": "uncsw-ad",
+    "country": "Andorra",
+    "isoCode": "AD",
+    "committee": "UNCSW",
+    "topicGroup": "Reproductive & Gender-Equity Policy Gaps",
+    "region": "Southwestern Europe",
+    "bloc": "WEOG",
+    "tier": "Observer",
+    "reason": "Relative domestic gap centers on reproductive-health access rules and gender-pay parity compared with peer European states.",
+    "rationale": "Relative domestic gap centers on reproductive-health access rules and gender-pay parity compared with peer European states.",
+    "topics": [
+      "reproductive health",
+      "pay parity",
+      "europe",
+      "women's rights",
+      "policy"
+    ]
+  },
+  {
+    "id": "uncsw-mw",
+    "country": "Malawi",
+    "isoCode": "MW",
+    "committee": "UNCSW",
+    "topicGroup": "Rural Birth Risks & Staffing Shortage",
+    "region": "Southern Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Predominantly rural population faces critical shortages of obstetric doctors, drugs, and maternity-ward capacity.",
+    "rationale": "Predominantly rural population faces critical shortages of obstetric doctors, drugs, and maternity-ward capacity.",
+    "topics": [
+      "rural births",
+      "staffing shortage",
+      "maternity wards",
+      "southern africa",
+      "health"
+    ]
+  },
+  {
+    "id": "uncsw-ga",
+    "country": "Gabon",
+    "isoCode": "GA",
+    "committee": "UNCSW",
+    "topicGroup": "Rural Maternal Access & Health Equity",
+    "region": "Central Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Sparse rural clinics and unequal prenatal-care distribution leave interior provinces far behind urban health outcomes.",
+    "rationale": "Sparse rural clinics and unequal prenatal-care distribution leave interior provinces far behind urban health outcomes.",
+    "topics": [
+      "rural clinics",
+      "prenatal care",
+      "health equity",
+      "central africa",
+      "maternal"
+    ]
+  },
+  {
+    "id": "uncsw-gh",
+    "country": "Ghana",
+    "isoCode": "GH",
+    "committee": "UNCSW",
+    "topicGroup": "Rural Maternal Care & Clinic Financing",
+    "region": "West Africa",
+    "bloc": "African Group",
+    "tier": "Regional",
+    "reason": "Northern rural clinics still face ambulance, blood-bank, and midwife shortfalls despite national health insurance.",
+    "rationale": "Northern rural clinics still face ambulance, blood-bank, and midwife shortfalls despite national health insurance.",
+    "topics": [
+      "midwife shortage",
+      "rural clinics",
+      "blood banks",
+      "west africa",
+      "maternal"
+    ]
+  },
+  {
+    "id": "uncsw-na",
+    "country": "Namibia",
+    "isoCode": "NA",
+    "committee": "UNCSW",
+    "topicGroup": "Rural Maternal Care & Gender Violence",
+    "region": "Southern Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Wide rural-distance barriers and high rates of gender-based violence keep maternal-equity targets lagging.",
+    "rationale": "Wide rural-distance barriers and high rates of gender-based violence keep maternal-equity targets lagging.",
+    "topics": [
+      "rural distances",
+      "gender violence",
+      "maternal care",
+      "southern africa",
+      "equity"
+    ]
+  },
+  {
+    "id": "uncsw-in",
+    "country": "India",
+    "isoCode": "IN",
+    "committee": "UNCSW",
+    "topicGroup": "Rural Maternal Care & Gender-Equity Gap",
+    "region": "South Asia",
+    "bloc": "Asia-Pacific / G4",
+    "tier": "Major Power",
+    "reason": "Persistent rural maternal healthcare disparities, anemia rates, and low female workforce participation remain key deficits.",
+    "rationale": "Persistent rural maternal healthcare disparities, anemia rates, and low female workforce participation remain key deficits.",
+    "topics": [
+      "maternal healthcare",
+      "rural access",
+      "anemia",
+      "female workforce",
+      "gender gap"
+    ]
+  },
+  {
+    "id": "uncsw-ke",
+    "country": "Kenya",
+    "isoCode": "KE",
+    "committee": "UNCSW",
+    "topicGroup": "Rural Maternal Care & Gender-Violence Gap",
+    "region": "East Africa",
+    "bloc": "African Group",
+    "tier": "Regional",
+    "reason": "Elevated maternal mortality in arid northern counties and persistent gender-based violence hinder equitable health access.",
+    "rationale": "Elevated maternal mortality in arid northern counties and persistent gender-based violence hinder equitable health access.",
+    "topics": [
+      "maternal mortality",
+      "arid counties",
+      "gender violence",
+      "east africa",
+      "health"
+    ]
+  },
+  {
+    "id": "uncsw-py",
+    "country": "Paraguay",
+    "isoCode": "PY",
+    "committee": "UNCSW",
+    "topicGroup": "Rural Maternal Care & Teen-Birth Rates",
+    "region": "South America",
+    "bloc": "GRULAC",
+    "tier": "Emerging",
+    "reason": "High adolescent pregnancy rates and uneven rural obstetric staffing drive stubborn maternal-health deficits.",
+    "rationale": "High adolescent pregnancy rates and uneven rural obstetric staffing drive stubborn maternal-health deficits.",
+    "topics": [
+      "adolescent births",
+      "rural obstetrics",
+      "maternal health",
+      "grulac",
+      "equity"
+    ]
+  },
+  {
+    "id": "uncsw-tg",
+    "country": "Togo",
+    "isoCode": "TG",
+    "committee": "UNCSW",
+    "topicGroup": "Rural Maternal Health & Gender Poverty",
+    "region": "West Africa",
+    "bloc": "African Group",
+    "tier": "Observer",
+    "reason": "Elevated maternal mortality and persistent rural disparities in skilled childbirth and girls' schooling lead deficits.",
+    "rationale": "Elevated maternal mortality and persistent rural disparities in skilled childbirth and girls' schooling lead deficits.",
+    "topics": [
+      "maternal health",
+      "girls' schooling",
+      "rural poverty",
+      "west africa",
+      "equity"
+    ]
+  },
+  {
+    "id": "uncsw-mg",
+    "country": "Madagascar",
+    "isoCode": "MG",
+    "committee": "UNCSW",
+    "topicGroup": "Rural Maternal Mortality & Climate Gaps",
+    "region": "East Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Severe rural poverty and cyclone-severed roads isolate expectant mothers from emergency obstetric care.",
+    "rationale": "Severe rural poverty and cyclone-severed roads isolate expectant mothers from emergency obstetric care.",
+    "topics": [
+      "maternal mortality",
+      "cyclone roads",
+      "rural poverty",
+      "africa",
+      "obstetrics"
+    ]
+  },
+  {
+    "id": "uncsw-bj",
+    "country": "Benin",
+    "isoCode": "BJ",
+    "committee": "UNCSW",
+    "topicGroup": "Rural Maternal Mortality & Clinic Access",
+    "region": "West Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Persistent rural maternal mortality and low skilled-birth attendance in northern districts remain primary deficits.",
+    "rationale": "Persistent rural maternal mortality and low skilled-birth attendance in northern districts remain primary deficits.",
+    "topics": [
+      "maternal mortality",
+      "skilled birth",
+      "rural clinics",
+      "west africa",
+      "health"
+    ]
+  },
+  {
+    "id": "uncsw-sb",
+    "country": "Solomon Islands",
+    "isoCode": "SB",
+    "committee": "UNCSW",
+    "topicGroup": "Rural Maternal Mortality & Clinic Access",
+    "region": "Oceania",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Observer",
+    "reason": "Scattered island geography and severe midwife shortages leave rural mothers reliant on delayed boat referrals.",
+    "rationale": "Scattered island geography and severe midwife shortages leave rural mothers reliant on delayed boat referrals.",
+    "topics": [
+      "boat referrals",
+      "midwife shortage",
+      "island health",
+      "pacific",
+      "maternal"
+    ]
+  },
+  {
+    "id": "uncsw-sn",
+    "country": "Senegal",
+    "isoCode": "SN",
+    "committee": "UNCSW",
+    "topicGroup": "Rural Maternal Mortality & Clinic Equity",
+    "region": "West Africa",
+    "bloc": "African Group",
+    "tier": "Regional",
+    "reason": "Interior regions still record high maternal mortality and midwife shortages despite stronger coastal health access.",
+    "rationale": "Interior regions still record high maternal mortality and midwife shortages despite stronger coastal health access.",
+    "topics": [
+      "maternal mortality",
+      "midwife gap",
+      "interior clinics",
+      "west africa",
+      "equity"
+    ]
+  },
+  {
+    "id": "uncsw-cg",
+    "country": "Congo",
+    "isoCode": "CG",
+    "committee": "UNCSW",
+    "topicGroup": "Rural Maternal Mortality & Clinic Gaps",
+    "region": "Central Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Rural-urban healthcare disparities and medicine supply bottlenecks keep preventable maternal mortality elevated.",
+    "rationale": "Rural-urban healthcare disparities and medicine supply bottlenecks keep preventable maternal mortality elevated.",
+    "topics": [
+      "maternal mortality",
+      "supply chains",
+      "rural health",
+      "central africa",
+      "equity"
+    ]
+  },
+  {
+    "id": "uncsw-zm",
+    "country": "Zambia",
+    "isoCode": "ZM",
+    "committee": "UNCSW",
+    "topicGroup": "Rural Maternal Mortality & Clinic Strain",
+    "region": "Southern Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Rural ambulance shortages, anemia, and unequal district staffing keep preventable maternal mortality stubbornly high.",
+    "rationale": "Rural ambulance shortages, anemia, and unequal district staffing keep preventable maternal mortality stubbornly high.",
+    "topics": [
+      "maternal mortality",
+      "ambulance gap",
+      "rural clinics",
+      "southern africa",
+      "health"
+    ]
+  },
+  {
+    "id": "uncsw-tz",
+    "country": "Tanzania",
+    "isoCode": "TZ",
+    "committee": "UNCSW",
+    "topicGroup": "Rural Maternal Mortality & Obstetric Gaps",
+    "region": "East Africa",
+    "bloc": "African Group",
+    "tier": "Regional",
+    "reason": "Substantial rural-urban gaps in emergency obstetric surgery and skilled attendance keep maternal mortality elevated.",
+    "rationale": "Substantial rural-urban gaps in emergency obstetric surgery and skilled attendance keep maternal mortality elevated.",
+    "topics": [
+      "obstetric surgery",
+      "rural attendance",
+      "maternal mortality",
+      "east africa",
+      "health"
+    ]
+  },
+  {
+    "id": "uncsw-tv",
+    "country": "Tuvalu",
+    "isoCode": "TV",
+    "committee": "UNCSW",
+    "topicGroup": "Sea-Level Risk & Maternal Evacuation Gap",
+    "region": "Oceania",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Observer",
+    "reason": "Tiny low-lying atolls face extreme climate threats and scarce specialist care requiring overseas medical evacuations.",
+    "rationale": "Tiny low-lying atolls face extreme climate threats and scarce specialist care requiring overseas medical evacuations.",
+    "topics": [
+      "sea-level rise",
+      "evacuation gap",
+      "atoll health",
+      "pacific",
+      "maternal"
+    ]
+  },
+  {
+    "id": "uncsw-ag",
+    "country": "Antigua and Barbuda",
+    "isoCode": "AG",
+    "committee": "UNCSW",
+    "topicGroup": "Small-Island Health & Resilience Gaps",
+    "region": "Caribbean",
+    "bloc": "GRULAC",
+    "tier": "Observer",
+    "reason": "Climate-exposed island health facilities face specialist obstetric shortages and disaster-disrupted maternal care.",
+    "rationale": "Climate-exposed island health facilities face specialist obstetric shortages and disaster-disrupted maternal care.",
+    "topics": [
+      "small island",
+      "obstetric shortage",
+      "climate resilience",
+      "caribbean",
+      "health"
+    ]
+  },
+  {
+    "id": "uncsw-gd",
+    "country": "Grenada",
+    "isoCode": "GD",
+    "committee": "UNCSW",
+    "topicGroup": "Small-Island Obstetric & Climate Risks",
+    "region": "Caribbean",
+    "bloc": "GRULAC",
+    "tier": "Observer",
+    "reason": "Limited hospital surge capacity and hurricane disruptions strain safe childbirth access for rural island communities.",
+    "rationale": "Limited hospital surge capacity and hurricane disruptions strain safe childbirth access for rural island communities.",
+    "topics": [
+      "island health",
+      "obstetric capacity",
+      "climate risk",
+      "caribbean",
+      "maternal"
+    ]
+  },
+  {
+    "id": "uncsw-li",
+    "country": "Liechtenstein",
+    "isoCode": "LI",
+    "committee": "UNCSW",
+    "topicGroup": "Wage-Gap & Political Representation",
+    "region": "Western Europe",
+    "bloc": "WEOG",
+    "tier": "Observer",
+    "reason": "Relative domestic deficit centers on persistent gender pay disparities and low female representation in corporate/public boards.",
+    "rationale": "Relative domestic deficit centers on persistent gender pay disparities and low female representation in corporate/public boards.",
+    "topics": [
+      "pay gap",
+      "board representation",
+      "europe",
+      "gender equity",
+      "policy"
+    ]
+  },
+  {
+    "id": "uncsw-ss",
+    "country": "South Sudan",
+    "isoCode": "SS",
+    "committee": "UNCSW",
+    "topicGroup": "World's Highest Maternal-Mortality Risk",
+    "region": "East Africa",
+    "bloc": "African Group",
+    "tier": "Emerging",
+    "reason": "Among the highest maternal mortality rates on earth amid fragile clinics, displacement, and acute midwife scarcity.",
+    "rationale": "Among the highest maternal mortality rates on earth amid fragile clinics, displacement, and acute midwife scarcity.",
+    "topics": [
+      "maternal mortality",
+      "fragile clinics",
+      "midwife scarcity",
+      "displacement",
+      "africa"
+    ]
+  },
+  {
+    "id": "ip-jo",
+    "country": "Jordan",
+    "isoCode": "JO",
+    "committee": "IP",
+    "topicGroup": "Cybercrime Law & Online Press Limits",
+    "region": "Middle East",
+    "bloc": "Arab Group",
+    "tier": "Emerging",
+    "reason": "Broad cybercrime penalties and pre-publication restrictions increasingly narrow independent reporting and online dissent.",
+    "rationale": "Broad cybercrime penalties and pre-publication restrictions increasingly narrow independent reporting and online dissent.",
+    "topics": [
+      "cybercrime law",
+      "online press",
+      "censorship",
+      "arab group",
+      "media"
+    ]
+  },
+  {
+    "id": "ip-mx",
+    "country": "Mexico",
+    "isoCode": "MX",
+    "committee": "IP",
+    "topicGroup": "Extreme Journalist Violence & Impunity",
+    "region": "North America",
+    "bloc": "GRULAC",
+    "tier": "Regional",
+    "reason": "Among the deadliest non-war countries for reporters due to organized-crime threats and widespread impunity.",
+    "rationale": "Among the deadliest non-war countries for reporters due to organized-crime threats and widespread impunity.",
+    "topics": [
+      "journalist killings",
+      "cartel threats",
+      "impunity",
+      "press safety",
+      "grulac"
+    ]
+  },
+  {
+    "id": "ip-bt",
+    "country": "Bhutan",
+    "isoCode": "BT",
+    "committee": "IP",
+    "topicGroup": "Independent Media & Financial Viability",
+    "region": "South Asia",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Emerging",
+    "reason": "Heavy reliance on government advertising and small private newsroom budgets limit truly independent investigative press.",
+    "rationale": "Heavy reliance on government advertising and small private newsroom budgets limit truly independent investigative press.",
+    "topics": [
+      "media viability",
+      "advertising dependence",
+      "press",
+      "south asia",
+      "transparency"
+    ]
+  },
+  {
+    "id": "ip-cn",
+    "country": "China",
+    "isoCode": "CN",
+    "committee": "IP",
+    "topicGroup": "Information Control & Press Censorship",
+    "region": "East Asia",
+    "bloc": "Asia-Pacific / P5",
+    "tier": "Major Power",
+    "reason": "Comprehensive state censorship, firewall restrictions, and detention of journalists represent severe global press-freedom deficits.",
+    "rationale": "Comprehensive state censorship, firewall restrictions, and detention of journalists represent severe global press-freedom deficits.",
+    "topics": [
+      "censorship",
+      "great firewall",
+      "state media",
+      "journalist detention",
+      "p5"
+    ]
+  },
+  {
+    "id": "ip-eg",
+    "country": "Egypt",
+    "isoCode": "EG",
+    "committee": "IP",
+    "topicGroup": "Journalist Detentions & Website Blocking",
+    "region": "North Africa",
+    "bloc": "African Group / Arab Group",
+    "tier": "Regional",
+    "reason": "Hundreds of blocked news sites, pre-trial detention of reporters, and strict media-council oversight crush independent press.",
+    "rationale": "Hundreds of blocked news sites, pre-trial detention of reporters, and strict media-council oversight crush independent press.",
+    "topics": [
+      "blocked news",
+      "journalist detention",
+      "media council",
+      "censorship",
+      "egypt"
+    ]
+  },
+  {
+    "id": "ip-mt",
+    "country": "Malta",
+    "isoCode": "MT",
+    "committee": "IP",
+    "topicGroup": "Journalist Impunity & SLAPP Threats",
+    "region": "Southern Europe",
+    "bloc": "European Union / WEOG",
+    "tier": "Observer",
+    "reason": "Slow anti-corruption accountability following high-profile journalist killings and SLAPP lawsuits strain press safety.",
+    "rationale": "Slow anti-corruption accountability following high-profile journalist killings and SLAPP lawsuits strain press safety.",
+    "topics": [
+      "journalist impunity",
+      "slapp suits",
+      "accountability",
+      "eu",
+      "press freedom"
+    ]
+  },
+  {
+    "id": "ip-hn",
+    "country": "Honduras",
+    "isoCode": "HN",
+    "committee": "IP",
+    "topicGroup": "Journalist Killings & High Impunity",
+    "region": "Central America",
+    "bloc": "GRULAC",
+    "tier": "Emerging",
+    "reason": "Persistent lethal threats against reporters and near-total impunity for attacks make press safety a severe deficit.",
+    "rationale": "Persistent lethal threats against reporters and near-total impunity for attacks make press safety a severe deficit.",
+    "topics": [
+      "journalist safety",
+      "impunity",
+      "media threats",
+      "central america",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-ph",
+    "country": "Philippines",
+    "isoCode": "PH",
+    "committee": "IP",
+    "topicGroup": "Journalist Safety & Red-Tagging Threats",
+    "region": "Southeast Asia",
+    "bloc": "ASEAN / Asia-Pacific",
+    "tier": "Regional",
+    "reason": "Targeted killings, cyber-libel charges, and red-tagging campaigns make the Philippines a high-risk press environment.",
+    "rationale": "Targeted killings, cyber-libel charges, and red-tagging campaigns make the Philippines a high-risk press environment.",
+    "topics": [
+      "red-tagging",
+      "cyber-libel",
+      "journalist killings",
+      "asean",
+      "press safety"
+    ]
+  },
+  {
+    "id": "ip-tr",
+    "country": "Turkey",
+    "isoCode": "TR",
+    "committee": "IP",
+    "topicGroup": "Mass Media Control & Reporter Trials",
+    "region": "Eurasia / Middle East",
+    "bloc": "WEOG / NATO",
+    "tier": "Regional",
+    "reason": "Corporate/state alignment of mainstream media and frequent journalist prosecutions make press freedom its sharpest deficit.",
+    "rationale": "Corporate/state alignment of mainstream media and frequent journalist prosecutions make press freedom its sharpest deficit.",
+    "topics": [
+      "media alignment",
+      "reporter trials",
+      "censorship",
+      "nato",
+      "press freedom"
+    ]
+  },
+  {
+    "id": "ip-rs",
+    "country": "Serbia",
+    "isoCode": "RS",
+    "committee": "IP",
+    "topicGroup": "Media Capture & Journalist Intimidation",
+    "region": "Southeastern Europe",
+    "bloc": "Eastern European Group",
+    "tier": "Regional",
+    "reason": "Pro-government tabloid dominance, public-fund capture, and verbal/physical pressure threaten independent reporters.",
+    "rationale": "Pro-government tabloid dominance, public-fund capture, and verbal/physical pressure threaten independent reporters.",
+    "topics": [
+      "media capture",
+      "tabloid bias",
+      "reporter pressure",
+      "balkans",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-hu",
+    "country": "Hungary",
+    "isoCode": "HU",
+    "committee": "IP",
+    "topicGroup": "Media Capture & Regulatory Bias",
+    "region": "Central Europe",
+    "bloc": "European Union",
+    "tier": "Regional",
+    "reason": "Concentrated pro-government media ownership and biased state-ad funding heavily erode independent journalism.",
+    "rationale": "Concentrated pro-government media ownership and biased state-ad funding heavily erode independent journalism.",
+    "topics": [
+      "media capture",
+      "state ads",
+      "editorial bias",
+      "eu",
+      "press freedom"
+    ]
+  },
+  {
+    "id": "ip-cz",
+    "country": "Czechia",
+    "isoCode": "CZ",
+    "committee": "IP",
+    "topicGroup": "Media Concentration & Disinformation",
+    "region": "Central Europe",
+    "bloc": "European Union",
+    "tier": "Regional",
+    "reason": "Politically linked media ownership and rising cross-border disinformation pressures test editorial independence.",
+    "rationale": "Politically linked media ownership and rising cross-border disinformation pressures test editorial independence.",
+    "topics": [
+      "media ownership",
+      "disinformation",
+      "editorial independence",
+      "eu",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-at",
+    "country": "Austria",
+    "isoCode": "AT",
+    "committee": "IP",
+    "topicGroup": "Media Concentration & Public-Trust Gaps",
+    "region": "Central Europe",
+    "bloc": "European Union / WEOG",
+    "tier": "Regional",
+    "reason": "High print/broadcast ownership concentration and political advertising pressures challenge editorial independence.",
+    "rationale": "High print/broadcast ownership concentration and political advertising pressures challenge editorial independence.",
+    "topics": [
+      "media concentration",
+      "editorial independence",
+      "public ads",
+      "europe",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-bg",
+    "country": "Bulgaria",
+    "isoCode": "BG",
+    "committee": "IP",
+    "topicGroup": "Media Ownership & Journalist Pressure",
+    "region": "Southeastern Europe",
+    "bloc": "European Union",
+    "tier": "Regional",
+    "reason": "Opaque media ownership, SLAPP lawsuits, and low editorial independence weaken public-interest journalism.",
+    "rationale": "Opaque media ownership, SLAPP lawsuits, and low editorial independence weaken public-interest journalism.",
+    "topics": [
+      "media ownership",
+      "slapp suits",
+      "journalist safety",
+      "eu",
+      "press freedom"
+    ]
+  },
+  {
+    "id": "ip-mk",
+    "country": "North Macedonia",
+    "isoCode": "MK",
+    "committee": "IP",
+    "topicGroup": "Media Polarization & Defamation Pressure",
+    "region": "Southeastern Europe",
+    "bloc": "Eastern European Group",
+    "tier": "Observer",
+    "reason": "Underfunded local newsrooms, partisan broadcast control, and online harassment impair independent journalism.",
+    "rationale": "Underfunded local newsrooms, partisan broadcast control, and online harassment impair independent journalism.",
+    "topics": [
+      "media polarization",
+      "online harassment",
+      "newsroom funding",
+      "balkans",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-kg",
+    "country": "Kyrgyzstan",
+    "isoCode": "KG",
+    "committee": "IP",
+    "topicGroup": "Media-Law Restrictions & Outlet Pressure",
+    "region": "Central Asia",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Emerging",
+    "reason": "Escalating libel suits, website blocks, and laws targeting independent outlets have eroded historic regional press freedom.",
+    "rationale": "Escalating libel suits, website blocks, and laws targeting independent outlets have eroded historic regional press freedom.",
+    "topics": [
+      "libel suits",
+      "website blocks",
+      "independent outlets",
+      "central asia",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-fj",
+    "country": "Fiji",
+    "isoCode": "FJ",
+    "committee": "IP",
+    "topicGroup": "Media-Regulation & Editorial Independence",
+    "region": "Oceania",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Observer",
+    "reason": "Lingering self-censorship and political pressure over broadcasting challenge sustained independent journalism.",
+    "rationale": "Lingering self-censorship and political pressure over broadcasting challenge sustained independent journalism.",
+    "topics": [
+      "self-censorship",
+      "broadcast pressure",
+      "editorial freedom",
+      "pacific",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-me",
+    "country": "Montenegro",
+    "isoCode": "ME",
+    "committee": "IP",
+    "topicGroup": "Organized-Crime Pressure & Reporter Safety",
+    "region": "Southeastern Europe",
+    "bloc": "Eastern European Group",
+    "tier": "Observer",
+    "reason": "Unresolved attacks on investigative journalists and polarized politically backed outlets undermine media safety.",
+    "rationale": "Unresolved attacks on investigative journalists and polarized politically backed outlets undermine media safety.",
+    "topics": [
+      "reporter safety",
+      "media polarization",
+      "balkans",
+      "impunity",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-tj",
+    "country": "Tajikistan",
+    "isoCode": "TJ",
+    "committee": "IP",
+    "topicGroup": "Press Crackdown & Independent-Media Loss",
+    "region": "Central Asia",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Emerging",
+    "reason": "Imprisonment of reporters, forced outlet closures, and tight internet filtering nearly erased independent journalism.",
+    "rationale": "Imprisonment of reporters, forced outlet closures, and tight internet filtering nearly erased independent journalism.",
+    "topics": [
+      "outlet closures",
+      "journalist prison",
+      "internet filter",
+      "central asia",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-az",
+    "country": "Azerbaijan",
+    "isoCode": "AZ",
+    "committee": "IP",
+    "topicGroup": "Press Freedom & Journalist Detention",
+    "region": "South Caucasus",
+    "bloc": "Non-Aligned Movement",
+    "tier": "Regional",
+    "reason": "Escalating arrests of independent reporters and tight state control over domestic outlets severely curtail press freedom.",
+    "rationale": "Escalating arrests of independent reporters and tight state control over domestic outlets severely curtail press freedom.",
+    "topics": [
+      "press freedom",
+      "journalist arrests",
+      "media control",
+      "caucasus",
+      "censorship"
+    ]
+  },
+  {
+    "id": "ip-dz",
+    "country": "Algeria",
+    "isoCode": "DZ",
+    "committee": "IP",
+    "topicGroup": "Press Freedom & Media Concentration",
+    "region": "North Africa",
+    "bloc": "African Group / Arab Group",
+    "tier": "Regional",
+    "reason": "Restrictive media laws, licensing hurdles, and prosecution of independent journalists narrow public-interest reporting.",
+    "rationale": "Restrictive media laws, licensing hurdles, and prosecution of independent journalists narrow public-interest reporting.",
+    "topics": [
+      "press freedom",
+      "media licensing",
+      "journalists",
+      "censorship",
+      "north africa"
+    ]
+  },
+  {
+    "id": "ip-rw",
+    "country": "Rwanda",
+    "isoCode": "RW",
+    "committee": "IP",
+    "topicGroup": "Press Freedom & Self-Censorship Deficit",
+    "region": "East Africa",
+    "bloc": "African Group",
+    "tier": "Regional",
+    "reason": "Strong maternal-health gains contrast starkly with severe restrictions, arrests, and self-censorship facing critical media.",
+    "rationale": "Strong maternal-health gains contrast starkly with severe restrictions, arrests, and self-censorship facing critical media.",
+    "topics": [
+      "press freedom",
+      "self-censorship",
+      "critical media",
+      "east africa",
+      "journalists"
+    ]
+  },
+  {
+    "id": "ip-om",
+    "country": "Oman",
+    "isoCode": "OM",
+    "committee": "IP",
+    "topicGroup": "Press Restrictions & Self-Censorship",
+    "region": "Middle East",
+    "bloc": "Arab Group",
+    "tier": "Regional",
+    "reason": "Broad penal restrictions on criticizing officials and strict publishing laws maintain entrenched self-censorship.",
+    "rationale": "Broad penal restrictions on criticizing officials and strict publishing laws maintain entrenched self-censorship.",
+    "topics": [
+      "self-censorship",
+      "publishing law",
+      "arab group",
+      "online speech",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-my",
+    "country": "Malaysia",
+    "isoCode": "MY",
+    "committee": "IP",
+    "topicGroup": "Printing Permits & Online Speech Laws",
+    "region": "Southeast Asia",
+    "bloc": "ASEAN / Non-Aligned",
+    "tier": "Regional",
+    "reason": "Licensing rules, sedition laws, and online-content takedowns restrict investigative journalism and critical commentary.",
+    "rationale": "Licensing rules, sedition laws, and online-content takedowns restrict investigative journalism and critical commentary.",
+    "topics": [
+      "licensing rules",
+      "sedition law",
+      "takedowns",
+      "asean",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-si",
+    "country": "Slovenia",
+    "isoCode": "SI",
+    "committee": "IP",
+    "topicGroup": "Public-Broadcast Funding & Harassment",
+    "region": "Central Europe",
+    "bloc": "European Union",
+    "tier": "Observer",
+    "reason": "Funding pressures, political interference debates, and online abuse against journalists represent its main relative deficit.",
+    "rationale": "Funding pressures, political interference debates, and online abuse against journalists represent its main relative deficit.",
+    "topics": [
+      "broadcast funding",
+      "online abuse",
+      "editorial pressure",
+      "eu",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-sk",
+    "country": "Slovakia",
+    "isoCode": "SK",
+    "committee": "IP",
+    "topicGroup": "Public-Media Independence & Safety",
+    "region": "Central Europe",
+    "bloc": "European Union",
+    "tier": "Observer",
+    "reason": "Overhauls of public broadcasting and lingering impacts of journalist killings fuel sharp editorial-freedom concerns.",
+    "rationale": "Overhauls of public broadcasting and lingering impacts of journalist killings fuel sharp editorial-freedom concerns.",
+    "topics": [
+      "public broadcast",
+      "journalist safety",
+      "editorial freedom",
+      "eu",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-it",
+    "country": "Italy",
+    "isoCode": "IT",
+    "committee": "IP",
+    "topicGroup": "SLAPP Lawsuits & Press-Freedom Pressure",
+    "region": "Southern Europe",
+    "bloc": "European Union / WEOG",
+    "tier": "Major Power",
+    "reason": "Organized-crime threats to reporters, vexatious defamation suits, and public-broadcaster politicking weigh on press freedom.",
+    "rationale": "Organized-crime threats to reporters, vexatious defamation suits, and public-broadcaster politicking weigh on press freedom.",
+    "topics": [
+      "slapp suits",
+      "reporter threats",
+      "public broadcast",
+      "eu",
+      "press freedom"
+    ]
+  },
+  {
+    "id": "ip-gq",
+    "country": "Equatorial Guinea",
+    "isoCode": "GQ",
+    "committee": "IP",
+    "topicGroup": "Severe Media Censorship & Transparency",
+    "region": "Central Africa",
+    "bloc": "African Group",
+    "tier": "Observer",
+    "reason": "Strict state dominance over television and radio prevents independent oversight and investigative journalism.",
+    "rationale": "Strict state dominance over television and radio prevents independent oversight and investigative journalism.",
+    "topics": [
+      "media censorship",
+      "transparency",
+      "state tv",
+      "central africa",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-ru",
+    "country": "Russian Federation",
+    "isoCode": "RU",
+    "committee": "IP",
+    "topicGroup": "Severe Wartime Censorship & Media Monopoly",
+    "region": "Eurasia",
+    "bloc": "Eastern European / P5",
+    "tier": "Major Power",
+    "reason": "Criminalization of independent reporting, state-media dominance, and journalist imprisonment drive severe press deficits.",
+    "rationale": "Criminalization of independent reporting, state-media dominance, and journalist imprisonment drive severe press deficits.",
+    "topics": [
+      "wartime censorship",
+      "state media",
+      "journalist arrests",
+      "disinformation",
+      "p5"
+    ]
+  },
+  {
+    "id": "ip-vn",
+    "country": "Viet Nam",
+    "isoCode": "VN",
+    "committee": "IP",
+    "topicGroup": "Single-Party Media Control & Censorship",
+    "region": "Southeast Asia",
+    "bloc": "ASEAN / Asia-Pacific",
+    "tier": "Emerging",
+    "reason": "All domestic media are state-controlled and online bloggers face harsh prison sentences under national-security laws.",
+    "rationale": "All domestic media are state-controlled and online bloggers face harsh prison sentences under national-security laws.",
+    "topics": [
+      "state media",
+      "blogger prison",
+      "cyber security",
+      "asean",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-ae",
+    "country": "United Arab Emirates",
+    "isoCode": "AE",
+    "committee": "IP",
+    "topicGroup": "Speech Controls & Media Surveillance",
+    "region": "Middle East",
+    "bloc": "Arab Group / Asia-Pacific",
+    "tier": "Regional",
+    "reason": "Strict cybercrime/publishing bans and advanced surveillance tools leave virtually no independent critical press.",
+    "rationale": "Strict cybercrime/publishing bans and advanced surveillance tools leave virtually no independent critical press.",
+    "topics": [
+      "publishing bans",
+      "surveillance",
+      "cybercrime law",
+      "arab group",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-gr",
+    "country": "Greece",
+    "isoCode": "GR",
+    "committee": "IP",
+    "topicGroup": "Spyware Scandals & Press-Freedom Decline",
+    "region": "Southern Europe",
+    "bloc": "European Union / WEOG",
+    "tier": "Regional",
+    "reason": "Commercial spyware surveillance of journalists and SLAPP suits have driven sharp drops in European press rankings.",
+    "rationale": "Commercial spyware surveillance of journalists and SLAPP suits have driven sharp drops in European press rankings.",
+    "topics": [
+      "spyware",
+      "journalist surveillance",
+      "slapp suits",
+      "eu",
+      "press freedom"
+    ]
+  },
+  {
+    "id": "ip-ma",
+    "country": "Morocco",
+    "isoCode": "MA",
+    "committee": "IP",
+    "topicGroup": "Spyware Targeting & Critical Press Laws",
+    "region": "North Africa",
+    "bloc": "African Group / Arab Group",
+    "tier": "Emerging",
+    "reason": "Prosecutions of critical journalists and commercial spyware allegations severely chill independent news reporting.",
+    "rationale": "Prosecutions of critical journalists and commercial spyware allegations severely chill independent news reporting.",
+    "topics": [
+      "spyware",
+      "journalist trials",
+      "chilling effect",
+      "north africa",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-la",
+    "country": "Lao People's Democratic Republic",
+    "isoCode": "LA",
+    "committee": "IP",
+    "topicGroup": "State Media Control & Censorship",
+    "region": "Southeast Asia",
+    "bloc": "ASEAN / Asia-Pacific",
+    "tier": "Emerging",
+    "reason": "Complete state ownership of domestic news media and penalties for online criticism leave minimal independent reporting.",
+    "rationale": "Complete state ownership of domestic news media and penalties for online criticism leave minimal independent reporting.",
+    "topics": [
+      "state media",
+      "online criticism",
+      "censorship",
+      "asean",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-dj",
+    "country": "Djibouti",
+    "isoCode": "DJ",
+    "committee": "IP",
+    "topicGroup": "State Media Control & Press Deficit",
+    "region": "East Africa",
+    "bloc": "African Group / Arab Group",
+    "tier": "Observer",
+    "reason": "Near-total state control of domestic broadcasters and intolerance of critical reporting severely limit press freedom.",
+    "rationale": "Near-total state control of domestic broadcasters and intolerance of critical reporting severely limit press freedom.",
+    "topics": [
+      "state broadcast",
+      "press freedom",
+      "east africa",
+      "censorship",
+      "media"
+    ]
+  },
+  {
+    "id": "ip-by",
+    "country": "Belarus",
+    "isoCode": "BY",
+    "committee": "IP",
+    "topicGroup": "State Media Monopoly & Censorship",
+    "region": "Eastern Europe",
+    "bloc": "Eastern European Group",
+    "tier": "Emerging",
+    "reason": "Outlawing of independent newsrooms, forced journalist exile, and pervasive censorship make press freedom its sharpest deficit.",
+    "rationale": "Outlawing of independent newsrooms, forced journalist exile, and pervasive censorship make press freedom its sharpest deficit.",
+    "topics": [
+      "censorship",
+      "independent media",
+      "journalist exile",
+      "state monopoly",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-sg",
+    "country": "Singapore",
+    "isoCode": "SG",
+    "committee": "IP",
+    "topicGroup": "State Press Alignment & Speech Laws",
+    "region": "Southeast Asia",
+    "bloc": "ASEAN / Asia-Pacific",
+    "tier": "Regional",
+    "reason": "Strict defamation, foreign-interference, and falsehood statutes tightly constrain independent investigative media.",
+    "rationale": "Strict defamation, foreign-interference, and falsehood statutes tightly constrain independent investigative media.",
+    "topics": [
+      "speech laws",
+      "media licensing",
+      "defamation",
+      "asean",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-cu",
+    "country": "Cuba",
+    "isoCode": "CU",
+    "committee": "IP",
+    "topicGroup": "State Press Monopoly & Online Controls",
+    "region": "Caribbean",
+    "bloc": "GRULAC / Non-Aligned",
+    "tier": "Regional",
+    "reason": "Banning of independent media outlets, restrictive speech laws, and internet throttling severely curb press freedom.",
+    "rationale": "Banning of independent media outlets, restrictive speech laws, and internet throttling severely curb press freedom.",
+    "topics": [
+      "state media",
+      "internet throttling",
+      "censorship",
+      "journalists",
+      "caribbean"
+    ]
+  },
+  {
+    "id": "ip-er",
+    "country": "Eritrea",
+    "isoCode": "ER",
+    "committee": "IP",
+    "topicGroup": "Total Independent-Press Ban",
+    "region": "East Africa",
+    "bloc": "African Group",
+    "tier": "Observer",
+    "reason": "Complete ban on private media and prolonged detention of journalists make Eritrea among the least free press environments.",
+    "rationale": "Complete ban on private media and prolonged detention of journalists make Eritrea among the least free press environments.",
+    "topics": [
+      "private media ban",
+      "journalist detention",
+      "censorship",
+      "east africa",
+      "press"
+    ]
+  },
+  {
+    "id": "ip-tm",
+    "country": "Turkmenistan",
+    "isoCode": "TM",
+    "committee": "IP",
+    "topicGroup": "Total State Media Monopoly & Isolation",
+    "region": "Central Asia",
+    "bloc": "Asia-Pacific Group",
+    "tier": "Observer",
+    "reason": "Near-total censorship, blocked global platforms, and absence of private media rank it among the lowest globally.",
+    "rationale": "Near-total censorship, blocked global platforms, and absence of private media rank it among the lowest globally.",
+    "topics": [
+      "state monopoly",
+      "blocked platforms",
+      "total censorship",
+      "central asia",
+      "press"
+    ]
+  }
+]

@@ -14,11 +14,20 @@
     "positionPaperDeadline": "TBD by Secretariat",
     "heroIntro": "A small, deliberate Model United Nations built around careful reading, honest debate, and unhurried diplomacy. Four committees, open preparation notes, and seats reserved for delegates who come ready to listen before they speak."
   },
+  "features": {
+    "showRegistration": false,
+    "matrixPublic": false,
+    "enableVisitorTracking": true
+  },
+  "integrations": {
+    "googleFormUrl": "",
+    "googleSheetCsvUrl": ""
+  },
   "navigation": [
     { "label": "Home", "path": "/" },
     { "label": "Committees", "path": "/committees" },
     { "label": "Prep Hub", "path": "/prep-hub" },
-    { "label": "Register", "path": "/register" }
+    { "label": "Register", "path": "/register", "requiresFlag": "showRegistration" }
   ],
   "heroImage": {
     "src": "/images/palais-des-nations.jpg",

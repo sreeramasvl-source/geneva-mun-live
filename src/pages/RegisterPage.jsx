@@ -2,9 +2,12 @@ import React, { useEffect, useState } from 'react';
 import { Check, ArrowLeft } from 'lucide-react';
 import config from '../config/conferenceConfig.json';
 
-export default function RegisterPage({ queryParams, onNavigate }) {
+export default function RegisterPage({ queryParams, onNavigate, siteSettings }) {
   const paramCommittee = queryParams.get('committee') || '';
   const paramCountry = queryParams.get('country') || '';
+
+  const registrationOpen = Boolean(siteSettings?.registration_open);
+  const googleFormUrl = (siteSettings?.google_form_url || '').trim();
 
   const [form, setForm] = useState({
     fullName: '',
@@ -37,6 +40,79 @@ export default function RegisterPage({ queryParams, onNavigate }) {
     setSubmitted(true);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
+
+  // Registration is intentionally hidden behind the registration_open flag.
+  // Toggle it ON from the Admin Dashboard or conferenceConfig.json to re-enable.
+  if (!registrationOpen) {
+    return (
+      <div>
+        <section className="page-header">
+          <div className="container">
+            <span className="plate-label">
+              Delegate Intake &middot; <span className="plate-label__num">Closed</span>
+            </span>
+            <h1 className="page-header__title">Registration Closed</h1>
+            <p className="page-header__subtitle">
+              Online registration on this site is currently paused while the Secretariat prepares
+              committee allocations. Please check back soon or review the Background Guides in the
+              meantime.
+            </p>
+          </div>
+        </section>
+
+        <section className="section">
+          <div className="container">
+            <div className="confirmation-sheet" style={{ maxWidth: '720px' }}>
+              <h2 className="section-title" style={{ fontSize: '1.65rem', marginBottom: '0.75rem' }}>
+                {googleFormUrl ? 'Submit interest via our Delegate Form' : 'Opening soon'}
+              </h2>
+              <p className="section-intro" style={{ marginBottom: '1.5rem' }}>
+                {googleFormUrl
+                  ? 'While on-site registration is closed, prospective delegates can submit their details through our official Google Form below.'
+                  : 'Dates and delegate intake links will be announced shortly by the Secretariat. For inquiries, write to '}
+                {!googleFormUrl && (
+                  <a
+                    href={`mailto:${config.site.secretariatEmail}`}
+                    style={{ color: 'var(--burgundy)', textDecoration: 'underline' }}
+                  >
+                    {config.site.secretariatEmail}
+                  </a>
+                )}
+                {!googleFormUrl && '.'}
+              </p>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
+                {googleFormUrl && (
+                  <a
+                    href={googleFormUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="btn btn--primary btn--sm"
+                  >
+                    Open Google Form
+                  </a>
+                )}
+                <button
+                  type="button"
+                  className="btn btn--sm"
+                  onClick={() => onNavigate('/prep-hub?tab=guides')}
+                >
+                  Read Background Guides
+                </button>
+                <button
+                  type="button"
+                  className="btn btn--ghost btn--sm"
+                  onClick={() => onNavigate('/')}
+                >
+                  <ArrowLeft size={14} />
+                  Return Home
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    );
+  }
 
   return (
     <div>

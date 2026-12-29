@@ -1,7 +1,13 @@
 import React, { useEffect } from 'react';
-import { X, ArrowRight } from 'lucide-react';
+import { X, ArrowRight, ExternalLink } from 'lucide-react';
+import config from '../config/conferenceConfig.json';
 
-export default function PortfolioRequestDrawer({ entry, onClose, onProceedToRegister }) {
+export default function PortfolioRequestDrawer({
+  entry,
+  onClose,
+  onProceedToRegister,
+  siteSettings
+}) {
   useEffect(() => {
     if (!entry) return;
     const handleKey = (e) => {
@@ -13,8 +19,12 @@ export default function PortfolioRequestDrawer({ entry, onClose, onProceedToRegi
 
   if (!entry) return null;
 
-  const statusClass = `status-badge status-badge--${entry.status.toLowerCase()}`;
   const isOpen = entry.status === 'Available';
+  const statusClass = `status-badge status-badge--${
+    isOpen ? 'available' : entry.status === 'Taken' || entry.status === 'Assigned' ? 'assigned' : entry.status.toLowerCase()
+  }`;
+  const registrationOpen = Boolean(siteSettings?.registration_open);
+  const googleFormUrl = (siteSettings?.google_form_url || '').trim();
 
   return (
     <div
@@ -48,40 +58,47 @@ export default function PortfolioRequestDrawer({ entry, onClose, onProceedToRegi
         <div className="drawer-body">
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', alignItems: 'center' }}>
             <span className={statusClass}>{entry.status}</span>
-            <span className="tag">{entry.bloc}</span>
+            <span className="tag">{entry.topicGroup || entry.bloc}</span>
             <span className="tag">{entry.region}</span>
           </div>
 
           {!isOpen && (
             <div className="drawer-notice">
-              This portfolio is currently marked <strong>{entry.status}</strong>. You may still submit a
-              registration form listing it as a preference or waitlist request—the Secretariat will
-              confirm final allocation manually.
+              This country is already marked <strong>{entry.status}</strong>. Under the one-person,
+              one-country rule, claimed countries cannot be assigned to another delegate.
             </div>
           )}
 
           <div className="reader-section">
             <h3 className="reader-section__heading">Delegation Brief</h3>
-            <p>{entry.notes}</p>
+            <p>{entry.notes || 'Curated delegation within this committee topic group.'}</p>
           </div>
 
-          <div className="reader-section">
-            <h3 className="reader-section__heading">Relevant Keywords</h3>
-            <div className="committee-card__tags">
-              {entry.topics.map((topic) => (
-                <span key={topic} className="tag">
-                  {topic}
-                </span>
-              ))}
+          {(entry.topics || []).length > 0 && (
+            <div className="reader-section">
+              <h3 className="reader-section__heading">Relevant Keywords</h3>
+              <div className="committee-card__tags">
+                {entry.topics.map((topic) => (
+                  <span key={topic} className="tag">
+                    {topic}
+                  </span>
+                ))}
+              </div>
             </div>
-          </div>
+          )}
 
           <div className="reader-section">
-            <h3 className="reader-section__heading">What Carries Over</h3>
+            <h3 className="reader-section__heading">Allocation Policy</h3>
             <p>
-              Continuing to the registration form will pre-fill{' '}
-              <strong>{entry.committee}</strong> and <strong>{entry.portfolio}</strong>. Room
-              assignments and final dates remain <em>TBD by Secretariat</em>.
+              Each delegate may hold exactly one country across the conference. Final confirmations
+              are sent manually by the Secretariat at{' '}
+              <a
+                href={`mailto:${config.site.secretariatEmail}`}
+                style={{ color: 'var(--burgundy)', textDecoration: 'underline' }}
+              >
+                {config.site.secretariatEmail}
+              </a>
+              .
             </p>
           </div>
         </div>
@@ -90,15 +107,27 @@ export default function PortfolioRequestDrawer({ entry, onClose, onProceedToRegi
           <button type="button" className="btn btn--ghost btn--sm" onClick={onClose}>
             Back to Matrix
           </button>
-          <button
-            type="button"
-            className="btn btn--primary btn--sm"
-            id="proceed-to-register-btn"
-            onClick={() => onProceedToRegister(entry)}
-          >
-            Continue to Register
-            <ArrowRight size={14} />
-          </button>
+          {isOpen && registrationOpen ? (
+            <button
+              type="button"
+              className="btn btn--primary btn--sm"
+              id="proceed-to-register-btn"
+              onClick={() => onProceedToRegister(entry)}
+            >
+              Continue to Register
+              <ArrowRight size={14} />
+            </button>
+          ) : isOpen && googleFormUrl ? (
+            <a
+              href={googleFormUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="btn btn--primary btn--sm"
+            >
+              Request via Google Form
+              <ExternalLink size={14} />
+            </a>
+          ) : null}
         </div>
       </div>
     </div>

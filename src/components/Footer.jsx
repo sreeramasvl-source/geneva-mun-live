@@ -1,11 +1,20 @@
 import React from 'react';
 import config from '../config/conferenceConfig.json';
 
-export default function Footer({ onNavigate }) {
+export default function Footer({ onNavigate, siteSettings }) {
   const handleClick = (e, path) => {
     e.preventDefault();
     onNavigate(path);
   };
+
+  const visibleNav = config.navigation.filter((item) => {
+    if (item.requiresFlag === 'showRegistration') {
+      return Boolean(siteSettings?.registration_open);
+    }
+    return true;
+  });
+
+  const matrixPublic = Boolean(siteSettings?.matrix_public);
 
   return (
     <footer className="site-footer">
@@ -48,7 +57,7 @@ export default function Footer({ onNavigate }) {
           <div>
             <h3 className="footer-heading">Conference</h3>
             <ul className="footer-list">
-              {config.navigation.map((item) => (
+              {visibleNav.map((item) => (
                 <li key={item.path}>
                   <a href={item.path} onClick={(e) => handleClick(e, item.path)}>
                     {item.label}
@@ -64,10 +73,12 @@ export default function Footer({ onNavigate }) {
               {config.committees.map((c) => (
                 <li key={c.id}>
                   <a
-                    href={`/prep-hub?tab=matrix&committee=${c.id}`}
-                    onClick={(e) => handleClick(e, `/prep-hub?tab=matrix&committee=${c.id}`)}
+                    href={`/prep-hub?tab=${matrixPublic ? 'matrix' : 'guides'}&committee=${c.id}`}
+                    onClick={(e) =>
+                      handleClick(e, `/prep-hub?tab=${matrixPublic ? 'matrix' : 'guides'}&committee=${c.id}`)
+                    }
                   >
-                    {c.shortName} — Matrix &amp; Guide
+                    {c.shortName} — {matrixPublic ? 'Matrix & Guide' : 'Background Guide'}
                   </a>
                 </li>
               ))}
@@ -79,8 +90,18 @@ export default function Footer({ onNavigate }) {
           <span>
             &copy; {new Date().getFullYear()} {config.site.wordmark}. {config.site.edition}.
           </span>
-          <span>
-            Map geometry via Natural Earth (1:110m). Archival photography credited to Wikimedia Commons contributors.
+          <span style={{ display: 'inline-flex', flexWrap: 'wrap', gap: '0.75rem', alignItems: 'center' }}>
+            <span>
+              Map geometry via Natural Earth (1:110m). Archival photography credited to Wikimedia Commons contributors.
+            </span>
+            <a
+              href="/admin"
+              id="footer-admin-link"
+              onClick={(e) => handleClick(e, '/admin')}
+              style={{ color: 'var(--ink-muted)', textDecoration: 'underline', textUnderlineOffset: '2px' }}
+            >
+              Secretariat Admin
+            </a>
           </span>
         </div>
       </div>
